@@ -33,8 +33,8 @@ jobs:
           rm -f report.md
           python scripts/check_ionity.py
           if [ -f report.md ]; then
-            mkdir -p reports/ionity
-            REPORT_FILE="reports/ionity/$(date -u +%Y-%m-%d).md"
+            mkdir -p reports
+            REPORT_FILE="reports/ionity-$(date -u +%Y-%m-%d).md"
             if [ -f "$REPORT_FILE" ]; then
               printf '\n\n---\n\n' >> "$REPORT_FILE"
               cat report.md >> "$REPORT_FILE"
@@ -53,8 +53,8 @@ jobs:
           curl -fsSLk "https://map.atlante.energy/geodata.json" -o atlante_raw.json
           python scripts/check_atlante.py atlante_raw.json
           if [ -f report.md ]; then
-            mkdir -p reports/atlante
-            REPORT_FILE="reports/atlante/$(date -u +%Y-%m-%d).md"
+            mkdir -p reports
+            REPORT_FILE="reports/atlante-$(date -u +%Y-%m-%d).md"
             if [ -f "$REPORT_FILE" ]; then
               printf '\n\n---\n\n' >> "$REPORT_FILE"
               cat report.md >> "$REPORT_FILE"
@@ -72,8 +72,8 @@ jobs:
           curl -fsSL "https://www.powerdot.eu/api/locations" -o powerdot_raw.json
           python scripts/check_powerdot.py powerdot_raw.json
           if [ -f report.md ]; then
-            mkdir -p reports/powerdot
-            REPORT_FILE="reports/powerdot/$(date -u +%Y-%m-%d).md"
+            mkdir -p reports
+            REPORT_FILE="reports/powerdot-$(date -u +%Y-%m-%d).md"
             if [ -f "$REPORT_FILE" ]; then
               printf '\n\n---\n\n' >> "$REPORT_FILE"
               cat report.md >> "$REPORT_FILE"
@@ -91,8 +91,8 @@ jobs:
           curl -fsSL "https://api.wowplug.com/map.json.php?b=1&c=w" -o wowplug_raw.json
           python scripts/check_wowplug.py wowplug_raw.json
           if [ -f report.md ]; then
-            mkdir -p reports/wowplug
-            REPORT_FILE="reports/wowplug/$(date -u +%Y-%m-%d).md"
+            mkdir -p reports
+            REPORT_FILE="reports/wowplug-$(date -u +%Y-%m-%d).md"
             if [ -f "$REPORT_FILE" ]; then
               printf '\n\n---\n\n' >> "$REPORT_FILE"
               cat report.md >> "$REPORT_FILE"
@@ -110,8 +110,8 @@ jobs:
           curl -fsSL "https://iberdrola-bppulse.pt/mapa-iberdrola/api/sites.json" -o sites_raw.json
           python scripts/check_iberdrola_bppulse.py sites_raw.json
           if [ -f report.md ]; then
-            mkdir -p reports/iberdrola-bppulse
-            REPORT_FILE="reports/iberdrola-bppulse/$(date -u +%Y-%m-%d).md"
+            mkdir -p reports
+            REPORT_FILE="reports/iberdrola-bppulse-$(date -u +%Y-%m-%d).md"
             if [ -f "$REPORT_FILE" ]; then
               printf '\n\n---\n\n' >> "$REPORT_FILE"
               cat report.md >> "$REPORT_FILE"
@@ -129,8 +129,8 @@ jobs:
           curl -fsSL "https://supercharge.info/service/supercharge/allSites" -o sc_raw.json
           python scripts/check_tesla_supercharger.py sc_raw.json
           if [ -f report.md ]; then
-            mkdir -p reports/tesla-supercharger
-            REPORT_FILE="reports/tesla-supercharger/$(date -u +%Y-%m-%d).md"
+            mkdir -p reports
+            REPORT_FILE="reports/tesla-supercharger-$(date -u +%Y-%m-%d).md"
             if [ -f "$REPORT_FILE" ]; then
               printf '\n\n---\n\n' >> "$REPORT_FILE"
               cat report.md >> "$REPORT_FILE"
