@@ -1,0 +1,5574 @@
+{
+  "1": {
+    "city": "Penacova",
+    "id": "1",
+    "latitude": "40.30327",
+    "longitude": "-8.32148",
+    "name": "PCV-00005"
+  },
+  "10": {
+    "city": "Viana do Alentejo",
+    "id": "10",
+    "latitude": "38.39273",
+    "longitude": "-8.15391",
+    "name": "VNT-00006"
+  },
+  "102": {
+    "city": "",
+    "id": "102",
+    "latitude": "38.7521779",
+    "longitude": "-9.1800052",
+    "name": "WOW-00003"
+  },
+  "103": {
+    "city": "Lousã",
+    "id": "103",
+    "latitude": "40.093802",
+    "longitude": "-8.196423",
+    "name": "LSA-00003"
+  },
+  "104": {
+    "city": "Cascais",
+    "id": "104",
+    "latitude": "38.7118772",
+    "longitude": "-9.3271938",
+    "name": "CSC-00057"
+  },
+  "105": {
+    "city": "Cascais",
+    "id": "105",
+    "latitude": "38.6987964",
+    "longitude": "-9.4380454",
+    "name": "CSC-00058"
+  },
+  "106": {
+    "city": "Tomar",
+    "id": "106",
+    "latitude": "39.60326",
+    "longitude": "-8.415738",
+    "name": "TMR-00003"
+  },
+  "107": {
+    "city": "Tomar",
+    "id": "107",
+    "latitude": "39.606032",
+    "longitude": "-8.410332",
+    "name": "TMR-00004"
+  },
+  "108": {
+    "city": "Cascais",
+    "id": "108",
+    "latitude": "38.701008",
+    "longitude": "-9.339318",
+    "name": "CSC-00073"
+  },
+  "11": {
+    "city": "São João da Madeira",
+    "id": "11",
+    "latitude": "40.894028",
+    "longitude": "-8.494806",
+    "name": "SJM-00022"
+  },
+  "12": {
+    "city": "São João da Madeira",
+    "id": "12",
+    "latitude": "40.897750",
+    "longitude": "-8.493167",
+    "name": "SJM-00035"
+  },
+  "13": {
+    "city": "Cascais",
+    "id": "13",
+    "latitude": "38.70245",
+    "longitude": "-9.42208",
+    "name": "CSC-00339"
+  },
+  "14": {
+    "city": "São João da Madeira",
+    "id": "14",
+    "latitude": "40.896331",
+    "longitude": "-8.494967",
+    "name": "SJM-00034"
+  },
+  "15": {
+    "city": "Oliveira de Frades",
+    "id": "15",
+    "latitude": "40.729504",
+    "longitude": "-8.1755076",
+    "name": "OFR-00008"
+  },
+  "16": {
+    "city": "Lisboa",
+    "id": "16",
+    "latitude": "38.774454",
+    "longitude": "-9.096803",
+    "name": "LSB-01076"
+  },
+  "163": {
+    "city": "Barreiro",
+    "id": "163",
+    "latitude": "38.624090",
+    "longitude": "-9.047440",
+    "name": "BRR-00019"
+  },
+  "164": {
+    "city": "Barreiro",
+    "id": "164",
+    "latitude": "38.65706",
+    "longitude": "-9.06009",
+    "name": "BRR-00020"
+  },
+  "165": {
+    "city": "Barreiro",
+    "id": "165",
+    "latitude": "38.626810",
+    "longitude": "-9.034360",
+    "name": "BRR-00021"
+  },
+  "166": {
+    "city": "Barreiro",
+    "id": "166",
+    "latitude": "38.653310",
+    "longitude": "-9.048900",
+    "name": "BRR-00022"
+  },
+  "167": {
+    "city": "Barreiro",
+    "id": "167",
+    "latitude": "38.655290",
+    "longitude": "-9.076370",
+    "name": "BRR-00023"
+  },
+  "168": {
+    "city": "Barreiro",
+    "id": "168",
+    "latitude": "38.59495",
+    "longitude": "-9.04463",
+    "name": "BRR-00024"
+  },
+  "169": {
+    "city": "Barreiro",
+    "id": "169",
+    "latitude": "38.66212",
+    "longitude": "-9.07801",
+    "name": "BRR-00025"
+  },
+  "17": {
+    "city": "Figueira da Foz",
+    "id": "17",
+    "latitude": "40.148475",
+    "longitude": "-8.855423",
+    "name": "FIG-00045"
+  },
+  "170": {
+    "city": "Barreiro",
+    "id": "170",
+    "latitude": "38.6651111",
+    "longitude": "-9.0763722",
+    "name": "BRR-00027"
+  },
+  "171": {
+    "city": "Barreiro",
+    "id": "171",
+    "latitude": "38.634063",
+    "longitude": "-9.042403",
+    "name": "BRR-00030"
+  },
+  "172": {
+    "city": "Tomar",
+    "id": "172",
+    "latitude": "39.60767",
+    "longitude": "-8.40506",
+    "name": "TMR-00011"
+  },
+  "173": {
+    "city": "Tomar",
+    "id": "173",
+    "latitude": "39.60535",
+    "longitude": "-8.4078",
+    "name": "TMR-00012"
+  },
+  "174": {
+    "city": "Tomar",
+    "id": "174",
+    "latitude": "39.60303",
+    "longitude": "-8.40921",
+    "name": "TMR-00013"
+  },
+  "175": {
+    "city": "Tomar",
+    "id": "175",
+    "latitude": "39.60013",
+    "longitude": "-8.40599",
+    "name": "TMR-00014"
+  },
+  "176": {
+    "city": "Tomar",
+    "id": "176",
+    "latitude": "39.61568",
+    "longitude": "-8.4004",
+    "name": "TMR-00015"
+  },
+  "177": {
+    "city": "Barreiro",
+    "id": "177",
+    "latitude": "38.6496389",
+    "longitude": "-9.0472583",
+    "name": "BRR-00028"
+  },
+  "178": {
+    "city": "Barreiro",
+    "id": "178",
+    "latitude": "38.653691",
+    "longitude": "-9.072941",
+    "name": "BRR-00037"
+  },
+  "179": {
+    "city": "Barreiro",
+    "id": "179",
+    "latitude": "38.642798",
+    "longitude": "-9.051861",
+    "name": "BRR-00039"
+  },
+  "180": {
+    "city": "Barreiro",
+    "id": "180",
+    "latitude": "38.640828",
+    "longitude": "-9.057865",
+    "name": "BRR-00040"
+  },
+  "181": {
+    "city": "Barreiro",
+    "id": "181",
+    "latitude": "38.649916",
+    "longitude": "-9.063264",
+    "name": "BRR-00041"
+  },
+  "182": {
+    "city": "Barreiro",
+    "id": "182",
+    "latitude": "38.656542",
+    "longitude": "-9.068592",
+    "name": "BRR-00042"
+  },
+  "183": {
+    "city": "Barreiro",
+    "id": "183",
+    "latitude": "38.661761111",
+    "longitude": "-9.080094444",
+    "name": "BRR-00056"
+  },
+  "184": {
+    "city": "Barreiro",
+    "id": "184",
+    "latitude": "38.662652777",
+    "longitude": "-9.079519444",
+    "name": "BRR-00057"
+  },
+  "185": {
+    "city": "Barreiro",
+    "id": "185",
+    "latitude": "38.660066666",
+    "longitude": "-9.075822222",
+    "name": "BRR-00058"
+  },
+  "186": {
+    "city": "Barreiro",
+    "id": "186",
+    "latitude": "38.659419444",
+    "longitude": "-9.080055555",
+    "name": "BRR-00059"
+  },
+  "187": {
+    "city": "Barreiro",
+    "id": "187",
+    "latitude": "38.664266666",
+    "longitude": "-9.076311111",
+    "name": "BRR-00060"
+  },
+  "188": {
+    "city": "Barreiro",
+    "id": "188",
+    "latitude": "38.661305555",
+    "longitude": "-9.075763888",
+    "name": "BRR-00061"
+  },
+  "189": {
+    "city": "Barreiro",
+    "id": "189",
+    "latitude": "38.659811111",
+    "longitude": "-9.076608333",
+    "name": "BRR-00062"
+  },
+  "190": {
+    "city": "Barreiro",
+    "id": "190",
+    "latitude": "38.65915",
+    "longitude": "-9.078777777",
+    "name": "BRR-00063"
+  },
+  "191": {
+    "city": "Barreiro",
+    "id": "191",
+    "latitude": "38.655044444",
+    "longitude": "-9.063486111",
+    "name": "BRR-00065"
+  },
+  "192": {
+    "city": "Barreiro",
+    "id": "192",
+    "latitude": "38.652311",
+    "longitude": "-9.066601",
+    "name": "BRR-00035"
+  },
+  "193": {
+    "city": "Barreiro",
+    "id": "193",
+    "latitude": "38.649536",
+    "longitude": "-9.064754",
+    "name": "BRR-00036"
+  },
+  "194": {
+    "city": "Barreiro",
+    "id": "194",
+    "latitude": "38.655764",
+    "longitude": "-9.053306",
+    "name": "BRR-00085"
+  },
+  "195": {
+    "city": "Barreiro",
+    "id": "195",
+    "latitude": "38.661300",
+    "longitude": "-9.060331",
+    "name": "BRR-00088"
+  },
+  "196": {
+    "city": "Barreiro",
+    "id": "196",
+    "latitude": "38.655250",
+    "longitude": "-9.065686",
+    "name": "BRR-00096"
+  },
+  "197": {
+    "city": "Barreiro",
+    "id": "197",
+    "latitude": "38.645148",
+    "longitude": "-9.052997",
+    "name": "BRR-00038"
+  },
+  "198": {
+    "city": "Barreiro",
+    "id": "198",
+    "latitude": "38.661489",
+    "longitude": "-9.063415",
+    "name": "BRR-00043"
+  },
+  "199": {
+    "city": "Barreiro",
+    "id": "199",
+    "latitude": "38.669631",
+    "longitude": "-9.050072",
+    "name": "BRR-00080"
+  },
+  "2": {
+    "city": "Penacova",
+    "id": "2",
+    "latitude": "40.30323",
+    "longitude": "-8.32145",
+    "name": "PCV-00006"
+  },
+  "200": {
+    "city": "Barreiro",
+    "id": "200",
+    "latitude": "38.665972",
+    "longitude": "-9.050731",
+    "name": "BRR-00081"
+  },
+  "201": {
+    "city": "Barreiro",
+    "id": "201",
+    "latitude": "38.651928",
+    "longitude": "-9.047861",
+    "name": "BRR-00082"
+  },
+  "202": {
+    "city": "Barreiro",
+    "id": "202",
+    "latitude": "38.662039",
+    "longitude": "-9.064919",
+    "name": "BRR-00091"
+  },
+  "203": {
+    "city": "Barreiro",
+    "id": "203",
+    "latitude": "38.656314",
+    "longitude": "-9.067492",
+    "name": "BRR-00098"
+  },
+  "204": {
+    "city": "Barreiro",
+    "id": "204",
+    "latitude": "38.652663",
+    "longitude": "-9.060047",
+    "name": "BRR-00029"
+  },
+  "205": {
+    "city": "Lousã",
+    "id": "205",
+    "latitude": "40.110027",
+    "longitude": "-8.254045",
+    "name": "LSA-00006"
+  },
+  "206": {
+    "city": "Tomar",
+    "id": "206",
+    "latitude": "39.6021",
+    "longitude": "-8.4119",
+    "name": "TMR-00024"
+  },
+  "207": {
+    "city": "Tomar",
+    "id": "207",
+    "latitude": "39.59945",
+    "longitude": "-8.41184",
+    "name": "TMR-00025"
+  },
+  "208": {
+    "city": "Barreiro",
+    "id": "208",
+    "latitude": "38.651806",
+    "longitude": "-9.055217",
+    "name": "BRR-00046"
+  },
+  "209": {
+    "city": "Barreiro",
+    "id": "209",
+    "latitude": "38.659797",
+    "longitude": "-9.078553",
+    "name": "BRR-00078"
+  },
+  "210": {
+    "city": "Barreiro",
+    "id": "210",
+    "latitude": "38.657947",
+    "longitude": "-9.070358",
+    "name": "BRR-00090"
+  },
+  "211": {
+    "city": "Caminha",
+    "id": "211",
+    "latitude": "41.8125",
+    "longitude": "-8.86254",
+    "name": "CMN-00009"
+  },
+  "212": {
+    "city": "Caminha",
+    "id": "212",
+    "latitude": "41.87128",
+    "longitude": "-8.83448",
+    "name": "CMN-00010"
+  },
+  "213": {
+    "city": "Caminha",
+    "id": "213",
+    "latitude": "41.87537",
+    "longitude": "-8.83642",
+    "name": "CMN-00011"
+  },
+  "214": {
+    "city": "Caminha",
+    "id": "214",
+    "latitude": "41.81103",
+    "longitude": "-8.85633",
+    "name": "CMN-00012"
+  },
+  "215": {
+    "city": "Barreiro",
+    "id": "215",
+    "latitude": "38.666947",
+    "longitude": "-9.054217",
+    "name": "BRR-00045"
+  },
+  "216": {
+    "city": "Barreiro",
+    "id": "216",
+    "latitude": "38.644542",
+    "longitude": "-9.062786",
+    "name": "BRR-00048"
+  },
+  "217": {
+    "city": "Barreiro",
+    "id": "217",
+    "latitude": "38.645408",
+    "longitude": "-9.057450",
+    "name": "BRR-00049"
+  },
+  "218": {
+    "city": "Barreiro",
+    "id": "218",
+    "latitude": "38.636683",
+    "longitude": "-9.046692",
+    "name": "BRR-00050"
+  },
+  "219": {
+    "city": "Barreiro",
+    "id": "219",
+    "latitude": "38.647094",
+    "longitude": "-9.064892",
+    "name": "BRR-00054"
+  },
+  "220": {
+    "city": "Barreiro",
+    "id": "220",
+    "latitude": "38.654628",
+    "longitude": "-9.071011",
+    "name": "BRR-00055"
+  },
+  "221": {
+    "city": "Barreiro",
+    "id": "221",
+    "latitude": "38.667508333",
+    "longitude": "-9.051244444",
+    "name": "BRR-00064"
+  },
+  "222": {
+    "city": "Barreiro",
+    "id": "222",
+    "latitude": "38.658822",
+    "longitude": "-9.080653",
+    "name": "BRR-00076"
+  },
+  "223": {
+    "city": "Barreiro",
+    "id": "223",
+    "latitude": "38.668653",
+    "longitude": "-9.053039",
+    "name": "BRR-00083"
+  },
+  "224": {
+    "city": "Barreiro",
+    "id": "224",
+    "latitude": "38.668631",
+    "longitude": "-9.049764",
+    "name": "BRR-00086"
+  },
+  "225": {
+    "city": "Barreiro",
+    "id": "225",
+    "latitude": "38.650692",
+    "longitude": "-9.056486",
+    "name": "BRR-00089"
+  },
+  "226": {
+    "city": "Barreiro",
+    "id": "226",
+    "latitude": "38.658994",
+    "longitude": "-9.060728",
+    "name": "BRR-00092"
+  },
+  "227": {
+    "city": "Barreiro",
+    "id": "227",
+    "latitude": "38.653733",
+    "longitude": "-9.062203",
+    "name": "BRR-00093"
+  },
+  "228": {
+    "city": "Barreiro",
+    "id": "228",
+    "latitude": "38.659358",
+    "longitude": "-9.064761",
+    "name": "BRR-00094"
+  },
+  "229": {
+    "city": "Barreiro",
+    "id": "229",
+    "latitude": "38.657683",
+    "longitude": "-9.063208",
+    "name": "BRR-00097"
+  },
+  "230": {
+    "city": "Barreiro",
+    "id": "230",
+    "latitude": "38.634200",
+    "longitude": "-9.041553",
+    "name": "BRR-00102"
+  },
+  "231": {
+    "city": "Barreiro",
+    "id": "231",
+    "latitude": "38.654294",
+    "longitude": "-9.072214",
+    "name": "BRR-00113"
+  },
+  "232": {
+    "city": "Barreiro",
+    "id": "232",
+    "latitude": "38.592733",
+    "longitude": "-9.039486",
+    "name": "BRR-00114"
+  },
+  "233": {
+    "city": "Barreiro",
+    "id": "233",
+    "latitude": "38.627078",
+    "longitude": "-9.047989",
+    "name": "BRR-00115"
+  },
+  "234": {
+    "city": "Barreiro",
+    "id": "234",
+    "latitude": "38.636961",
+    "longitude": "-9.041000",
+    "name": "BRR-00116"
+  },
+  "235": {
+    "city": "Tomar",
+    "id": "235",
+    "latitude": "39.6049",
+    "longitude": "-8.40202",
+    "name": "TMR-00022"
+  },
+  "236": {
+    "city": "Barreiro",
+    "id": "236",
+    "latitude": "38.646097",
+    "longitude": "-9.054756",
+    "name": "BRR-00051"
+  },
+  "237": {
+    "city": "Barreiro",
+    "id": "237",
+    "latitude": "38.646714",
+    "longitude": "-9.064225",
+    "name": "BRR-00052"
+  },
+  "238": {
+    "city": "Barreiro",
+    "id": "238",
+    "latitude": "38.669225",
+    "longitude": "-9.048172",
+    "name": "BRR-00084"
+  },
+  "239": {
+    "city": "Barreiro",
+    "id": "239",
+    "latitude": "38.651753",
+    "longitude": "-9.059636",
+    "name": "BRR-00095"
+  },
+  "240": {
+    "city": "Barreiro",
+    "id": "240",
+    "latitude": "38.656906",
+    "longitude": "-9.072825",
+    "name": "BRR-00100"
+  },
+  "241": {
+    "city": "Barreiro",
+    "id": "241",
+    "latitude": "38.653378",
+    "longitude": "-9.068892",
+    "name": "BRR-00101"
+  },
+  "242": {
+    "city": "Barreiro",
+    "id": "242",
+    "latitude": "38.661589",
+    "longitude": "-9.080797",
+    "name": "BRR-00106"
+  },
+  "243": {
+    "city": "Barreiro",
+    "id": "243",
+    "latitude": "38.651897",
+    "longitude": "-9.067564",
+    "name": "BRR-00112"
+  },
+  "244": {
+    "city": "Barreiro",
+    "id": "244",
+    "latitude": "38.636897",
+    "longitude": "-9.038181",
+    "name": "BRR-00117"
+  },
+  "245": {
+    "city": "Barreiro",
+    "id": "245",
+    "latitude": "38.619650",
+    "longitude": "-9.030325",
+    "name": "BRR-00118"
+  },
+  "246": {
+    "city": "Barreiro",
+    "id": "246",
+    "latitude": "38.651511",
+    "longitude": "-9.067986",
+    "name": "BRR-00126"
+  },
+  "247": {
+    "city": "Barreiro",
+    "id": "247",
+    "latitude": "38.654211",
+    "longitude": "-9.069814",
+    "name": "BRR-00127"
+  },
+  "248": {
+    "city": "Barreiro",
+    "id": "248",
+    "latitude": "38.650214",
+    "longitude": "-9.055092",
+    "name": "BRR-00053"
+  },
+  "249": {
+    "city": "Barreiro",
+    "id": "249",
+    "latitude": "38.660586",
+    "longitude": "-9.056786",
+    "name": "BRR-00087"
+  },
+  "250": {
+    "city": "Barreiro",
+    "id": "250",
+    "latitude": "38.644019",
+    "longitude": "-9.055797",
+    "name": "BRR-00109"
+  },
+  "251": {
+    "city": "Mira",
+    "id": "251",
+    "latitude": "40.456133",
+    "longitude": "-8.798650",
+    "name": "MIR-00005"
+  },
+  "252": {
+    "city": "Estremoz",
+    "id": "252",
+    "latitude": "38.843516",
+    "longitude": "-7.585696",
+    "name": "ETZ-00015"
+  },
+  "253": {
+    "city": "Estremoz",
+    "id": "253",
+    "latitude": "38.83928",
+    "longitude": "-7.58327",
+    "name": "ETZ-00016"
+  },
+  "254": {
+    "city": "Estremoz",
+    "id": "254",
+    "latitude": "38.85003",
+    "longitude": "-7.58856",
+    "name": "ETZ-00018"
+  },
+  "255": {
+    "city": "Estremoz",
+    "id": "255",
+    "latitude": "38.85235",
+    "longitude": "-7.59057",
+    "name": "ETZ-00014"
+  },
+  "256": {
+    "city": "Estremoz",
+    "id": "256",
+    "latitude": "38.84485",
+    "longitude": "-7.58747",
+    "name": "ETZ-00017"
+  },
+  "257": {
+    "city": "Mira",
+    "id": "257",
+    "latitude": "40.45531",
+    "longitude": "-8.80285",
+    "name": "MIR-00004"
+  },
+  "258": {
+    "city": "Barreiro",
+    "id": "258",
+    "latitude": "38.654972222",
+    "longitude": "-9.060475",
+    "name": "BRR-00066"
+  },
+  "259": {
+    "city": "Barreiro",
+    "id": "259",
+    "latitude": "38.653477777",
+    "longitude": "-9.066244444",
+    "name": "BRR-00067"
+  },
+  "260": {
+    "city": "Barreiro",
+    "id": "260",
+    "latitude": "38.664528",
+    "longitude": "-9.050200",
+    "name": "BRR-00079"
+  },
+  "261": {
+    "city": "Barreiro",
+    "id": "261",
+    "latitude": "38.641689",
+    "longitude": "-9.056192",
+    "name": "BRR-00099"
+  },
+  "262": {
+    "city": "Barreiro",
+    "id": "262",
+    "latitude": "38.656158",
+    "longitude": "-9.061839",
+    "name": "BRR-00107"
+  },
+  "263": {
+    "city": "Barreiro",
+    "id": "263",
+    "latitude": "38.6575741",
+    "longitude": "-9.0619514",
+    "name": "BRR-00108"
+  },
+  "264": {
+    "city": "Barreiro",
+    "id": "264",
+    "latitude": "38.643919",
+    "longitude": "-9.057228",
+    "name": "BRR-00110"
+  },
+  "265": {
+    "city": "Barreiro",
+    "id": "265",
+    "latitude": "38.664288888",
+    "longitude": "-9.079422222",
+    "name": "BRR-00120"
+  },
+  "266": {
+    "city": "Olhão",
+    "id": "266",
+    "latitude": "37.041006",
+    "longitude": "-7.850990",
+    "name": "OLH-00014"
+  },
+  "267": {
+    "city": "Olhão",
+    "id": "267",
+    "latitude": "37.026921",
+    "longitude": "-7.839943",
+    "name": "OLH-00016"
+  },
+  "268": {
+    "city": "Olhão",
+    "id": "268",
+    "latitude": "37.040132",
+    "longitude": "-7.849850",
+    "name": "OLH-00017"
+  },
+  "269": {
+    "city": "Olhão",
+    "id": "269",
+    "latitude": "37.029428",
+    "longitude": "-7.839887",
+    "name": "OLH-00018"
+  },
+  "270": {
+    "city": "Olhão",
+    "id": "270",
+    "latitude": "37.032819",
+    "longitude": "-7.835148",
+    "name": "OLH-00021"
+  },
+  "271": {
+    "city": "Olhão",
+    "id": "271",
+    "latitude": "37.057146",
+    "longitude": "-7.869926",
+    "name": "OLH-00023"
+  },
+  "272": {
+    "city": "Olhão",
+    "id": "272",
+    "latitude": "37.034308",
+    "longitude": "-7.833055",
+    "name": "OLH-00025"
+  },
+  "273": {
+    "city": "Olhão",
+    "id": "273",
+    "latitude": "37.039011",
+    "longitude": "-7.851044",
+    "name": "OLH-00031"
+  },
+  "274": {
+    "city": "Olhão",
+    "id": "274",
+    "latitude": "37.044660",
+    "longitude": "-7.817723",
+    "name": "OLH-00034"
+  },
+  "275": {
+    "city": "Olhão",
+    "id": "275",
+    "latitude": "37.032398",
+    "longitude": "-7.833530",
+    "name": "OLH-00036"
+  },
+  "276": {
+    "city": "Tomar",
+    "id": "276",
+    "latitude": "39.60482",
+    "longitude": "-8.408697",
+    "name": "TMR-00027"
+  },
+  "277": {
+    "city": "Tomar",
+    "id": "277",
+    "latitude": "39.60264",
+    "longitude": "-8.41065",
+    "name": "TMR-00028"
+  },
+  "278": {
+    "city": "Tomar",
+    "id": "278",
+    "latitude": "39.60757",
+    "longitude": "-8.40447",
+    "name": "TMR-00029"
+  },
+  "279": {
+    "city": "Tomar",
+    "id": "279",
+    "latitude": "39.6036",
+    "longitude": "-8.40752",
+    "name": "TMR-00030"
+  },
+  "280": {
+    "city": "Tomar",
+    "id": "280",
+    "latitude": "39.60033",
+    "longitude": "-8.41043",
+    "name": "TMR-00031"
+  },
+  "281": {
+    "city": "Tomar",
+    "id": "281",
+    "latitude": "39.599744444",
+    "longitude": "-8.401947222",
+    "name": "TMR-00036"
+  },
+  "282": {
+    "city": "Grândola",
+    "id": "282",
+    "latitude": "38.071678",
+    "longitude": "-8.418518",
+    "name": "GDL-00015"
+  },
+  "283": {
+    "city": "Olhão",
+    "id": "283",
+    "latitude": "37.024544",
+    "longitude": "-7.848042",
+    "name": "OLH-00008"
+  },
+  "284": {
+    "city": "Olhão",
+    "id": "284",
+    "latitude": "37.031270",
+    "longitude": "-7.847743",
+    "name": "OLH-00011"
+  },
+  "285": {
+    "city": "Olhão",
+    "id": "285",
+    "latitude": "37.031798",
+    "longitude": "-7.846560",
+    "name": "OLH-00013"
+  },
+  "286": {
+    "city": "Olhão",
+    "id": "286",
+    "latitude": "37.028944",
+    "longitude": "-7.836674",
+    "name": "OLH-00020"
+  },
+  "287": {
+    "city": "Olhão",
+    "id": "287",
+    "latitude": "37.034650",
+    "longitude": "-7.828644",
+    "name": "OLH-00022"
+  },
+  "288": {
+    "city": "Olhão",
+    "id": "288",
+    "latitude": "37.03623",
+    "longitude": "-7.83085",
+    "name": "OLH-00024"
+  },
+  "289": {
+    "city": "Olhão",
+    "id": "289",
+    "latitude": "37.041883",
+    "longitude": "-7.829806",
+    "name": "OLH-00026"
+  },
+  "290": {
+    "city": "Olhão",
+    "id": "290",
+    "latitude": "37.082234",
+    "longitude": "-7.787491",
+    "name": "OLH-00030"
+  },
+  "291": {
+    "city": "Barreiro",
+    "id": "291",
+    "latitude": "38.660167",
+    "longitude": "-9.081867",
+    "name": "BRR-00077"
+  },
+  "292": {
+    "city": "Barreiro",
+    "id": "292",
+    "latitude": "38.652283",
+    "longitude": "-9.070486",
+    "name": "BRR-00111"
+  },
+  "293": {
+    "city": "Barreiro",
+    "id": "293",
+    "latitude": "38.644416666",
+    "longitude": "-9.059",
+    "name": "BRR-00121"
+  },
+  "294": {
+    "city": "Olhão",
+    "id": "294",
+    "latitude": "37.027392",
+    "longitude": "-7.850286",
+    "name": "OLH-00009"
+  },
+  "295": {
+    "city": "Olhão",
+    "id": "295",
+    "latitude": "37.030879",
+    "longitude": "-7.847281",
+    "name": "OLH-00010"
+  },
+  "296": {
+    "city": "Olhão",
+    "id": "296",
+    "latitude": "37.051535",
+    "longitude": "-7.754004",
+    "name": "OLH-00038"
+  },
+  "297": {
+    "city": "Tomar",
+    "id": "297",
+    "latitude": "39.60441",
+    "longitude": "-8.40436",
+    "name": "TMR-00021"
+  },
+  "298": {
+    "city": "Viana do Alentejo",
+    "id": "298",
+    "latitude": "38.334291666",
+    "longitude": "-8.001980555",
+    "name": "VNT-00004"
+  },
+  "299": {
+    "city": "Barreiro",
+    "id": "299",
+    "latitude": "38.637194444",
+    "longitude": "-9.047411",
+    "name": "BRR-00119"
+  },
+  "3": {
+    "city": "Sernancelhe",
+    "id": "3",
+    "latitude": "40.896355",
+    "longitude": "-7.494448",
+    "name": "SRN-00003"
+  },
+  "300": {
+    "city": "Barreiro",
+    "id": "300",
+    "latitude": "38.6488",
+    "longitude": "-9.048358333",
+    "name": "BRR-00124"
+  },
+  "301": {
+    "city": "Caminha",
+    "id": "301",
+    "latitude": "41.849594444",
+    "longitude": "-8.862088888",
+    "name": "CMN-00014"
+  },
+  "302": {
+    "city": "Caminha",
+    "id": "302",
+    "latitude": "41.816175",
+    "longitude": "-8.860002777",
+    "name": "CMN-00015"
+  },
+  "303": {
+    "city": "Caminha",
+    "id": "303",
+    "latitude": "41.816027777",
+    "longitude": "-8.867616666",
+    "name": "CMN-00016"
+  },
+  "304": {
+    "city": "Caminha",
+    "id": "304",
+    "latitude": "41.802994444",
+    "longitude": "-8.856383333",
+    "name": "CMN-00017"
+  },
+  "305": {
+    "city": "Caminha",
+    "id": "305",
+    "latitude": "41.814297222",
+    "longitude": "-8.858494444",
+    "name": "CMN-00018"
+  },
+  "306": {
+    "city": "Caminha",
+    "id": "306",
+    "latitude": "41.847838888",
+    "longitude": "-8.866002777",
+    "name": "CMN-00019"
+  },
+  "307": {
+    "city": "Caminha",
+    "id": "307",
+    "latitude": "41.821977777",
+    "longitude": "-8.866272222",
+    "name": "CMN-00023"
+  },
+  "308": {
+    "city": "Olhão",
+    "id": "308",
+    "latitude": "37.032881",
+    "longitude": "-7.848272",
+    "name": "OLH-00012"
+  },
+  "309": {
+    "city": "Olhão",
+    "id": "309",
+    "latitude": "37.035758",
+    "longitude": "-7.836998",
+    "name": "OLH-00019"
+  },
+  "310": {
+    "city": "Olhão",
+    "id": "310",
+    "latitude": "37.037556",
+    "longitude": "-7.834635",
+    "name": "OLH-00027"
+  },
+  "311": {
+    "city": "Viana do Alentejo",
+    "id": "311",
+    "latitude": "38.337627",
+    "longitude": "-8.0072972",
+    "name": "VNT-00002"
+  },
+  "312": {
+    "city": "Viana do Alentejo",
+    "id": "312",
+    "latitude": "38.390413888",
+    "longitude": "-7.967136111",
+    "name": "VNT-00003"
+  },
+  "313": {
+    "city": "Viana do Alentejo",
+    "id": "313",
+    "latitude": "38.389686111",
+    "longitude": "-8.149275",
+    "name": "VNT-00005"
+  },
+  "314": {
+    "city": "Beja",
+    "id": "314",
+    "latitude": "38.02162",
+    "longitude": "-7.864430",
+    "name": "BJA-00032"
+  },
+  "315": {
+    "city": "Beja",
+    "id": "315",
+    "latitude": "38.0174",
+    "longitude": "-7.8683",
+    "name": "BJA-00033"
+  },
+  "316": {
+    "city": "Beja",
+    "id": "316",
+    "latitude": "38.0153037",
+    "longitude": "-7.87288",
+    "name": "BJA-00035"
+  },
+  "317": {
+    "city": "Beja",
+    "id": "317",
+    "latitude": "38.01452",
+    "longitude": "-7.86328",
+    "name": "BJA-00037"
+  },
+  "318": {
+    "city": "Beja",
+    "id": "318",
+    "latitude": "38.0102383",
+    "longitude": "-7.86542",
+    "name": "BJA-00039"
+  },
+  "319": {
+    "city": "Beja",
+    "id": "319",
+    "latitude": "38.013883",
+    "longitude": "-7.87322088",
+    "name": "BJA-00034"
+  },
+  "320": {
+    "city": "Beja",
+    "id": "320",
+    "latitude": "38.007641",
+    "longitude": "-7.86486",
+    "name": "BJA-00041"
+  },
+  "321": {
+    "city": "Beja",
+    "id": "321",
+    "latitude": "38.015195",
+    "longitude": "-7.8690833",
+    "name": "BJA-00042"
+  },
+  "322": {
+    "city": "Beja",
+    "id": "322",
+    "latitude": "38.01353",
+    "longitude": "-7.8604360",
+    "name": "BJA-00043"
+  },
+  "323": {
+    "city": "Beja",
+    "id": "323",
+    "latitude": "38.009967",
+    "longitude": "-7.8603245",
+    "name": "BJA-00044"
+  },
+  "324": {
+    "city": "Beja",
+    "id": "324",
+    "latitude": "38.0114995",
+    "longitude": "-7.868146",
+    "name": "BJA-00046"
+  },
+  "325": {
+    "city": "Beja",
+    "id": "325",
+    "latitude": "38.00722",
+    "longitude": "-7.8539664",
+    "name": "BJA-00047"
+  },
+  "326": {
+    "city": "Beja",
+    "id": "326",
+    "latitude": "38.056156",
+    "longitude": "-7.985202",
+    "name": "BJA-00048"
+  },
+  "327": {
+    "city": "Beja",
+    "id": "327",
+    "latitude": "38.020901",
+    "longitude": "-7.809315",
+    "name": "BJA-00050"
+  },
+  "328": {
+    "city": "Beja",
+    "id": "328",
+    "latitude": "38.018347",
+    "longitude": "-7.854745",
+    "name": "BJA-00052"
+  },
+  "329": {
+    "city": "Barreiro",
+    "id": "329",
+    "latitude": "38.652988888",
+    "longitude": "-9.067766666",
+    "name": "BRR-00122"
+  },
+  "330": {
+    "city": "Barreiro",
+    "id": "330",
+    "latitude": "38.655138888",
+    "longitude": "-9.072230555",
+    "name": "BRR-00123"
+  },
+  "331": {
+    "city": "Olhão",
+    "id": "331",
+    "latitude": "37.028027",
+    "longitude": "-7.848400",
+    "name": "OLH-00035"
+  },
+  "332": {
+    "city": "Beja",
+    "id": "332",
+    "latitude": "38.110444",
+    "longitude": "-7.85678",
+    "name": "BJA-00051"
+  },
+  "333": {
+    "city": "Sousel",
+    "id": "333",
+    "latitude": "38.9530650",
+    "longitude": "-7.6743796",
+    "name": "SSL-00002"
+  },
+  "334": {
+    "city": "Alvito",
+    "id": "334",
+    "latitude": "38.259690",
+    "longitude": "-7.993317",
+    "name": "AVT-00002"
+  },
+  "335": {
+    "city": "Alvito",
+    "id": "335",
+    "latitude": "38.289982",
+    "longitude": "-8.03919",
+    "name": "AVT-00003"
+  },
+  "336": {
+    "city": "Alvito",
+    "id": "336",
+    "latitude": "38.293528",
+    "longitude": "-8.03535",
+    "name": "AVT-00004"
+  },
+  "337": {
+    "city": "Beja",
+    "id": "337",
+    "latitude": "37.92456",
+    "longitude": "-7.7936420",
+    "name": "BJA-00049"
+  },
+  "338": {
+    "city": "Oliveira de Frades",
+    "id": "338",
+    "latitude": "40.7265653",
+    "longitude": "-8.1745439",
+    "name": "OFR-00004"
+  },
+  "339": {
+    "city": "Oliveira de Frades",
+    "id": "339",
+    "latitude": "40.728363",
+    "longitude": "-8.172168774",
+    "name": "OFR-00005"
+  },
+  "340": {
+    "city": "Montijo",
+    "id": "340",
+    "latitude": "38.706313",
+    "longitude": "-8.9748286",
+    "name": "MTJ-00045"
+  },
+  "341": {
+    "city": "Montijo",
+    "id": "341",
+    "latitude": "38.708458",
+    "longitude": "-8.9869600",
+    "name": "MTJ-00046"
+  },
+  "342": {
+    "city": "Montijo",
+    "id": "342",
+    "latitude": "38.711963",
+    "longitude": "-8.9840000",
+    "name": "MTJ-00049"
+  },
+  "343": {
+    "city": "Montijo",
+    "id": "343",
+    "latitude": "38.7161031",
+    "longitude": "-8.9671784",
+    "name": "MTJ-00059"
+  },
+  "344": {
+    "city": "Lisboa",
+    "id": "344",
+    "latitude": "38.771917",
+    "longitude": "-9.177151",
+    "name": "LSB-00810"
+  },
+  "345": {
+    "city": "Lisboa",
+    "id": "345",
+    "latitude": "38.771864",
+    "longitude": "-9.177104",
+    "name": "LSB-00811"
+  },
+  "346": {
+    "city": "Lisboa",
+    "id": "346",
+    "latitude": "38.771954",
+    "longitude": "-9.177173",
+    "name": "LSB-00812"
+  },
+  "347": {
+    "city": "Lisboa",
+    "id": "347",
+    "latitude": "38.772004",
+    "longitude": "-9.177213",
+    "name": "LSB-00813"
+  },
+  "348": {
+    "city": "Montijo",
+    "id": "348",
+    "latitude": "38.708195",
+    "longitude": "-8.9536535",
+    "name": "MTJ-00079"
+  },
+  "349": {
+    "city": "Montijo",
+    "id": "349",
+    "latitude": "38.7059331",
+    "longitude": "-8.9542247",
+    "name": "MTJ-00063"
+  },
+  "350": {
+    "city": "Montijo",
+    "id": "350",
+    "latitude": "38.7074460",
+    "longitude": "-8.9528136",
+    "name": "MTJ-00080"
+  },
+  "351": {
+    "city": "Montijo",
+    "id": "351",
+    "latitude": "38.7081933",
+    "longitude": "-8.9568186",
+    "name": "MTJ-00081"
+  },
+  "352": {
+    "city": "Montijo",
+    "id": "352",
+    "latitude": "38.707147",
+    "longitude": "-8.9877230",
+    "name": "MTJ-00047"
+  },
+  "353": {
+    "city": "Montijo",
+    "id": "353",
+    "latitude": "38.7125926",
+    "longitude": "-8.9815318",
+    "name": "MTJ-00050"
+  },
+  "354": {
+    "city": "Montijo",
+    "id": "354",
+    "latitude": "38.707474",
+    "longitude": "-8.981136",
+    "name": "MTJ-00053"
+  },
+  "355": {
+    "city": "Montijo",
+    "id": "355",
+    "latitude": "38.707358",
+    "longitude": "-8.9862600",
+    "name": "MTJ-00068"
+  },
+  "356": {
+    "city": "Montijo",
+    "id": "356",
+    "latitude": "38.7059416",
+    "longitude": "-8.980359",
+    "name": "MTJ-00069"
+  },
+  "357": {
+    "city": "Montijo",
+    "id": "357",
+    "latitude": "38.7007798",
+    "longitude": "-8.9573918",
+    "name": "MTJ-00071"
+  },
+  "358": {
+    "city": "Montijo",
+    "id": "358",
+    "latitude": "38.7115195",
+    "longitude": "-8.9771090",
+    "name": "MTJ-00054"
+  },
+  "359": {
+    "city": "Montijo",
+    "id": "359",
+    "latitude": "38.704972",
+    "longitude": "-8.95157",
+    "name": "MTJ-00058"
+  },
+  "360": {
+    "city": "Montijo",
+    "id": "360",
+    "latitude": "38.712598",
+    "longitude": "-8.969086",
+    "name": "MTJ-00075"
+  },
+  "361": {
+    "city": "Montijo",
+    "id": "361",
+    "latitude": "38.7015786",
+    "longitude": "-8.9586910",
+    "name": "MTJ-00072"
+  },
+  "362": {
+    "city": "Montijo",
+    "id": "362",
+    "latitude": "38.710432",
+    "longitude": "-8.9595262",
+    "name": "MTJ-00082"
+  },
+  "363": {
+    "city": "Montijo",
+    "id": "363",
+    "latitude": "38.708522",
+    "longitude": "-8.976438",
+    "name": "MTJ-00096"
+  },
+  "364": {
+    "city": "Montijo",
+    "id": "364",
+    "latitude": "38.706542",
+    "longitude": "-8.9494262",
+    "name": "MTJ-00064"
+  },
+  "365": {
+    "city": "Montijo",
+    "id": "365",
+    "latitude": "38.7039457",
+    "longitude": "-8.9494851",
+    "name": "MTJ-00077"
+  },
+  "366": {
+    "city": "Montijo",
+    "id": "366",
+    "latitude": "38.714271",
+    "longitude": "-8.963760",
+    "name": "MTJ-00073"
+  },
+  "367": {
+    "city": "Oliveira de Frades",
+    "id": "367",
+    "latitude": "40.739183",
+    "longitude": "-8.1726710",
+    "name": "OFR-00007"
+  },
+  "368": {
+    "city": "Lisboa",
+    "id": "368",
+    "latitude": "38.773915",
+    "longitude": "-9.096512",
+    "name": "LSB-00684"
+  },
+  "369": {
+    "city": "Lisboa",
+    "id": "369",
+    "latitude": "38.773957",
+    "longitude": "-9.096785",
+    "name": "LSB-00685"
+  },
+  "370": {
+    "city": "Lisboa",
+    "id": "370",
+    "latitude": "38.774036",
+    "longitude": "-9.096591",
+    "name": "LSB-00686"
+  },
+  "371": {
+    "city": "Lisboa",
+    "id": "371",
+    "latitude": "38.773827",
+    "longitude": "-9.096049",
+    "name": "MOBI-LSB-00714"
+  },
+  "372": {
+    "city": "Lisboa",
+    "id": "372",
+    "latitude": "38.774230",
+    "longitude": "-9.096580",
+    "name": "MOBI-LSB-00715"
+  },
+  "373": {
+    "city": "São João da Madeira",
+    "id": "373",
+    "latitude": "40.897022",
+    "longitude": "-8.494278",
+    "name": "SJM-00026"
+  },
+  "374": {
+    "city": "São João da Madeira",
+    "id": "374",
+    "latitude": "40.898907",
+    "longitude": "-8.500429",
+    "name": "SJM-00027"
+  },
+  "375": {
+    "city": "São João da Madeira",
+    "id": "375",
+    "latitude": "40.894170",
+    "longitude": "-8.483359",
+    "name": "SJM-00029"
+  },
+  "376": {
+    "city": "São João da Madeira",
+    "id": "376",
+    "latitude": "40.898389",
+    "longitude": "-8.491056",
+    "name": "SJM-00030"
+  },
+  "377": {
+    "city": "São João da Madeira",
+    "id": "377",
+    "latitude": "40.892535",
+    "longitude": "-8.496454",
+    "name": "SJM-00032"
+  },
+  "378": {
+    "city": "São João da Madeira",
+    "id": "378",
+    "latitude": "40.900944",
+    "longitude": "-8.492768",
+    "name": "SJM-00036"
+  },
+  "379": {
+    "city": "São João da Madeira",
+    "id": "379",
+    "latitude": "40.896660",
+    "longitude": "-8.498609",
+    "name": "SJM-00044"
+  },
+  "380": {
+    "city": "Penacova",
+    "id": "380",
+    "latitude": "40.3032621",
+    "longitude": "-8.3214577",
+    "name": "PCV-00004"
+  },
+  "381": {
+    "city": "Lousã",
+    "id": "381",
+    "latitude": "40.158387",
+    "longitude": "-8.213287",
+    "name": "LSA-00009"
+  },
+  "382": {
+    "city": "Montijo",
+    "id": "382",
+    "latitude": "38.711622",
+    "longitude": "-8.967043",
+    "name": "MTJ-00076"
+  },
+  "383": {
+    "city": "Montijo",
+    "id": "383",
+    "latitude": "38.7091335",
+    "longitude": "-8.9814820",
+    "name": "MTJ-00052"
+  },
+  "384": {
+    "city": "Lousã",
+    "id": "384",
+    "latitude": "40.111594",
+    "longitude": "-8.250812",
+    "name": "LSA-00005"
+  },
+  "385": {
+    "city": "Lousã",
+    "id": "385",
+    "latitude": "40.118337",
+    "longitude": "-8.242196",
+    "name": "LSA-00007"
+  },
+  "386": {
+    "city": "Lousã",
+    "id": "386",
+    "latitude": "40.110157",
+    "longitude": "-8.249911",
+    "name": "LSA-00008"
+  },
+  "387": {
+    "city": "Lousã",
+    "id": "387",
+    "latitude": "40.114457",
+    "longitude": "-8.244711",
+    "name": "LSA-00010"
+  },
+  "388": {
+    "city": "São João da Madeira",
+    "id": "388",
+    "latitude": "40.902750",
+    "longitude": "-8.481088",
+    "name": "SJM-00028"
+  },
+  "389": {
+    "city": "São João da Madeira",
+    "id": "389",
+    "latitude": "40.903556",
+    "longitude": "-8.495694",
+    "name": "SJM-00039"
+  },
+  "390": {
+    "city": "São João da Madeira",
+    "id": "390",
+    "latitude": "40.901306",
+    "longitude": "-8.484000",
+    "name": "SJM-00043"
+  },
+  "391": {
+    "city": "São João da Madeira",
+    "id": "391",
+    "latitude": "40.904917",
+    "longitude": "-8.483278",
+    "name": "SJM-00042"
+  },
+  "392": {
+    "city": "São João da Madeira",
+    "id": "392",
+    "latitude": "40.910297",
+    "longitude": "-8.491713",
+    "name": "SJM-00031"
+  },
+  "393": {
+    "city": "São João da Madeira",
+    "id": "393",
+    "latitude": "40.885500",
+    "longitude": "-8.486500",
+    "name": "SJM-00038"
+  },
+  "395": {
+    "city": "São João da Madeira",
+    "id": "395",
+    "latitude": "40.893017",
+    "longitude": "-8.484830",
+    "name": "SJM-00045"
+  },
+  "396": {
+    "city": "São João da Madeira",
+    "id": "396",
+    "latitude": "40.913977",
+    "longitude": "-8.488658",
+    "name": "SJM-00046"
+  },
+  "397": {
+    "city": "São João da Madeira",
+    "id": "397",
+    "latitude": "40.904981",
+    "longitude": "-8.496247",
+    "name": "SJM-00025"
+  },
+  "398": {
+    "city": "Montijo",
+    "id": "398",
+    "latitude": "38.710228",
+    "longitude": "-8.9865600",
+    "name": "MTJ-00048"
+  },
+  "399": {
+    "city": "Montijo",
+    "id": "399",
+    "latitude": "38.70335",
+    "longitude": "-8.9626554",
+    "name": "MTJ-00084"
+  },
+  "4": {
+    "city": "Loures",
+    "id": "4",
+    "latitude": "38.8216521",
+    "longitude": "-9.1758779",
+    "name": "LRS-00125"
+  },
+  "400": {
+    "city": "Montijo",
+    "id": "400",
+    "latitude": "38.704225",
+    "longitude": "-8.9459722",
+    "name": "MTJ-00060"
+  },
+  "401": {
+    "city": "Montijo",
+    "id": "401",
+    "latitude": "38.702018",
+    "longitude": "-8.948684",
+    "name": "MTJ-00061"
+  },
+  "402": {
+    "city": "Cascais",
+    "id": "402",
+    "latitude": "38.710594",
+    "longitude": "-9.414241",
+    "name": "CSC-00223"
+  },
+  "403": {
+    "city": "Cascais",
+    "id": "403",
+    "latitude": "38.729379",
+    "longitude": "-9.407777",
+    "name": "CSC-00224"
+  },
+  "404": {
+    "city": "Cascais",
+    "id": "404",
+    "latitude": "38.737113",
+    "longitude": "-9.396178",
+    "name": "CSC-00225"
+  },
+  "405": {
+    "city": "Cascais",
+    "id": "405",
+    "latitude": "38.703183",
+    "longitude": "-9.422794",
+    "name": "CSC-00226"
+  },
+  "406": {
+    "city": "Cascais",
+    "id": "406",
+    "latitude": "38.704071",
+    "longitude": "-9.337795",
+    "name": "CSC-00227"
+  },
+  "407": {
+    "city": "Cascais",
+    "id": "407",
+    "latitude": "38.742865",
+    "longitude": "-9.390161",
+    "name": "CSC-00228"
+  },
+  "408": {
+    "city": "Cascais",
+    "id": "408",
+    "latitude": "38.699169",
+    "longitude": "-9.335271",
+    "name": "CSC-00229"
+  },
+  "409": {
+    "city": "Cascais",
+    "id": "409",
+    "latitude": "38.716070",
+    "longitude": "-9.404918",
+    "name": "CSC-00230"
+  },
+  "410": {
+    "city": "Cascais",
+    "id": "410",
+    "latitude": "38.695069",
+    "longitude": "-9.373683",
+    "name": "CSC-00231"
+  },
+  "411": {
+    "city": "Cascais",
+    "id": "411",
+    "latitude": "38.691810",
+    "longitude": "-9.354640",
+    "name": "CSC-00232"
+  },
+  "412": {
+    "city": "Cascais",
+    "id": "412",
+    "latitude": "38.70338",
+    "longitude": "-9.43895",
+    "name": "CSC-00233"
+  },
+  "413": {
+    "city": "Cascais",
+    "id": "413",
+    "latitude": "38.684647",
+    "longitude": "-9.345131",
+    "name": "CSC-00234"
+  },
+  "414": {
+    "city": "São João da Madeira",
+    "id": "414",
+    "latitude": "40.885279",
+    "longitude": "-8.486472",
+    "name": "SJM-00037"
+  },
+  "415": {
+    "city": "São João da Madeira",
+    "id": "415",
+    "latitude": "40.899583",
+    "longitude": "-8.496056",
+    "name": "SJM-00024"
+  },
+  "416": {
+    "city": "São João da Madeira",
+    "id": "416",
+    "latitude": "40.907544",
+    "longitude": "-8.482131",
+    "name": "SJM-00040"
+  },
+  "417": {
+    "city": "Cabeceiras de Basto",
+    "id": "417",
+    "latitude": "41.514277777",
+    "longitude": "-7.988805555",
+    "name": "CBC-00012"
+  },
+  "418": {
+    "city": "Cabeceiras de Basto",
+    "id": "418",
+    "latitude": "41.484138888",
+    "longitude": "-7.959544444",
+    "name": "CBC-00016"
+  },
+  "419": {
+    "city": "Cabeceiras de Basto",
+    "id": "419",
+    "latitude": "41.487938888",
+    "longitude": "-7.961636111",
+    "name": "CBC-00017"
+  },
+  "420": {
+    "city": "Santo Tirso",
+    "id": "420",
+    "latitude": "41.34258",
+    "longitude": "-8.48766",
+    "name": "STS-00034"
+  },
+  "421": {
+    "city": "Santo Tirso",
+    "id": "421",
+    "latitude": "41.344453",
+    "longitude": "-8.480223",
+    "name": "STS-00035"
+  },
+  "422": {
+    "city": "Santo Tirso",
+    "id": "422",
+    "latitude": "41.338847",
+    "longitude": "-8.489283",
+    "name": "STS-00037"
+  },
+  "423": {
+    "city": "Santo Tirso",
+    "id": "423",
+    "latitude": "41.348154",
+    "longitude": "-8.477870",
+    "name": "STS-00038"
+  },
+  "424": {
+    "city": "Santo Tirso",
+    "id": "424",
+    "latitude": "41.358000",
+    "longitude": "-8.365723",
+    "name": "STS-00039"
+  },
+  "425": {
+    "city": "Santo Tirso",
+    "id": "425",
+    "latitude": "41.35903",
+    "longitude": "-8.40587",
+    "name": "STS-00040"
+  },
+  "426": {
+    "city": "Santo Tirso",
+    "id": "426",
+    "latitude": "41.36692",
+    "longitude": "-8.39958",
+    "name": "STS-00041"
+  },
+  "427": {
+    "city": "Santo Tirso",
+    "id": "427",
+    "latitude": "41.363782",
+    "longitude": "-8.474168",
+    "name": "STS-00042"
+  },
+  "428": {
+    "city": "Santo Tirso",
+    "id": "428",
+    "latitude": "41.336347",
+    "longitude": "-8.474659",
+    "name": "STS-00043"
+  },
+  "429": {
+    "city": "Santo Tirso",
+    "id": "429",
+    "latitude": "41.258959",
+    "longitude": "-8.484445",
+    "name": "STS-00044"
+  },
+  "430": {
+    "city": "Cascais",
+    "id": "430",
+    "latitude": "38.684959",
+    "longitude": "-9.346751",
+    "name": "CSC-00236"
+  },
+  "431": {
+    "city": "Cascais",
+    "id": "431",
+    "latitude": "38.694587",
+    "longitude": "-9.364050",
+    "name": "CSC-00238"
+  },
+  "432": {
+    "city": "Cascais",
+    "id": "432",
+    "latitude": "38.689390",
+    "longitude": "-9.341701",
+    "name": "CSC-00239"
+  },
+  "433": {
+    "city": "Cascais",
+    "id": "433",
+    "latitude": "38.708422",
+    "longitude": "-9.356059",
+    "name": "CSC-00240"
+  },
+  "434": {
+    "city": "Cascais",
+    "id": "434",
+    "latitude": "38.728761",
+    "longitude": "-9.373875",
+    "name": "CSC-00241"
+  },
+  "435": {
+    "city": "Cascais",
+    "id": "435",
+    "latitude": "38.692513",
+    "longitude": "-9.365950",
+    "name": "CSC-00242"
+  },
+  "436": {
+    "city": "Cascais",
+    "id": "436",
+    "latitude": "38.697683",
+    "longitude": "-9.351862",
+    "name": "CSC-00244"
+  },
+  "437": {
+    "city": "Cascais",
+    "id": "437",
+    "latitude": "38.693815",
+    "longitude": "-9.356750",
+    "name": "CSC-00245"
+  },
+  "438": {
+    "city": "Cascais",
+    "id": "438",
+    "latitude": "38.705057",
+    "longitude": "-9.379572",
+    "name": "CSC-00246"
+  },
+  "439": {
+    "city": "Cascais",
+    "id": "439",
+    "latitude": "38.697491",
+    "longitude": "-9.366548",
+    "name": "CSC-00247"
+  },
+  "440": {
+    "city": "Cascais",
+    "id": "440",
+    "latitude": "38.712719",
+    "longitude": "-9.362319",
+    "name": "CSC-00248"
+  },
+  "441": {
+    "city": "Cascais",
+    "id": "441",
+    "latitude": "38.696408",
+    "longitude": "-9.344600",
+    "name": "CSC-00249"
+  },
+  "442": {
+    "city": "Cascais",
+    "id": "442",
+    "latitude": "38.705383",
+    "longitude": "-9.355359",
+    "name": "CSC-00250"
+  },
+  "443": {
+    "city": "Cascais",
+    "id": "443",
+    "latitude": "38.701521",
+    "longitude": "-9.346997",
+    "name": "CSC-00251"
+  },
+  "444": {
+    "city": "Cascais",
+    "id": "444",
+    "latitude": "38.684238",
+    "longitude": "-9.329642",
+    "name": "CSC-00252"
+  },
+  "445": {
+    "city": "Cascais",
+    "id": "445",
+    "latitude": "38.713702",
+    "longitude": "-9.415586",
+    "name": "CSC-00253"
+  },
+  "446": {
+    "city": "Cascais",
+    "id": "446",
+    "latitude": "38.714932",
+    "longitude": "-9.324945",
+    "name": "CSC-00254"
+  },
+  "447": {
+    "city": "Cascais",
+    "id": "447",
+    "latitude": "38.712128",
+    "longitude": "-9.330360",
+    "name": "CSC-00255"
+  },
+  "448": {
+    "city": "Cascais",
+    "id": "448",
+    "latitude": "38.703762",
+    "longitude": "-9.344200",
+    "name": "CSC-00257"
+  },
+  "449": {
+    "city": "Cascais",
+    "id": "449",
+    "latitude": "38.694989",
+    "longitude": "-9.421471",
+    "name": "CSC-00258"
+  },
+  "450": {
+    "city": "Cascais",
+    "id": "450",
+    "latitude": "38.712302",
+    "longitude": "-9.414860",
+    "name": "CSC-00259"
+  },
+  "451": {
+    "city": "Cascais",
+    "id": "451",
+    "latitude": "38.729218",
+    "longitude": "-9.409745",
+    "name": "CSC-00260"
+  },
+  "452": {
+    "city": "Cascais",
+    "id": "452",
+    "latitude": "38.716391",
+    "longitude": "-9.383537",
+    "name": "CSC-00263"
+  },
+  "453": {
+    "city": "Cascais",
+    "id": "453",
+    "latitude": "38.703399",
+    "longitude": "-9.427457",
+    "name": "CSC-00264"
+  },
+  "454": {
+    "city": "Cascais",
+    "id": "454",
+    "latitude": "38.6927080",
+    "longitude": "-9.3506386",
+    "name": "CSC-00265"
+  },
+  "455": {
+    "city": "Cascais",
+    "id": "455",
+    "latitude": "38.698764",
+    "longitude": "-9.444532",
+    "name": "CSC-00266"
+  },
+  "456": {
+    "city": "Cascais",
+    "id": "456",
+    "latitude": "38.732232",
+    "longitude": "-9.413044",
+    "name": "CSC-00267"
+  },
+  "457": {
+    "city": "Cascais",
+    "id": "457",
+    "latitude": "38.699801",
+    "longitude": "-9.421800",
+    "name": "CSC-00268"
+  },
+  "458": {
+    "city": "Cascais",
+    "id": "458",
+    "latitude": "38.693395",
+    "longitude": "-9.334487",
+    "name": "CSC-00269"
+  },
+  "459": {
+    "city": "Cascais",
+    "id": "459",
+    "latitude": "38.704375",
+    "longitude": "-9.441648",
+    "name": "CSC-00270"
+  },
+  "460": {
+    "city": "Cascais",
+    "id": "460",
+    "latitude": "38.695023",
+    "longitude": "-9.349568",
+    "name": "CSC-00271"
+  },
+  "461": {
+    "city": "Cascais",
+    "id": "461",
+    "latitude": "38.712223",
+    "longitude": "-9.421533",
+    "name": "CSC-00272"
+  },
+  "462": {
+    "city": "Cascais",
+    "id": "462",
+    "latitude": "38.703912",
+    "longitude": "-9.432164",
+    "name": "CSC-00274"
+  },
+  "463": {
+    "city": "Cascais",
+    "id": "463",
+    "latitude": "38.732592",
+    "longitude": "-9.388162",
+    "name": "CSC-00275"
+  },
+  "464": {
+    "city": "Cascais",
+    "id": "464",
+    "latitude": "38.695956",
+    "longitude": "-9.363099",
+    "name": "CSC-00276"
+  },
+  "465": {
+    "city": "Cascais",
+    "id": "465",
+    "latitude": "38.746622",
+    "longitude": "-9.387518",
+    "name": "CSC-00277"
+  },
+  "466": {
+    "city": "Montijo",
+    "id": "466",
+    "latitude": "38.7139296",
+    "longitude": "-8.9543571",
+    "name": "MTJ-00057"
+  },
+  "467": {
+    "city": "Montijo",
+    "id": "467",
+    "latitude": "38.708817",
+    "longitude": "-8.92648",
+    "name": "MTJ-00070"
+  },
+  "468": {
+    "city": "Montijo",
+    "id": "468",
+    "latitude": "38.71276",
+    "longitude": "-8.96068",
+    "name": "MTJ-00074"
+  },
+  "469": {
+    "city": "Montijo",
+    "id": "469",
+    "latitude": "38.709001",
+    "longitude": "-8.952771",
+    "name": "MTJ-00078"
+  },
+  "470": {
+    "city": "Montijo",
+    "id": "470",
+    "latitude": "38.7128321",
+    "longitude": "-8.9750078",
+    "name": "MTJ-00086"
+  },
+  "471": {
+    "city": "Montijo",
+    "id": "471",
+    "latitude": "38.700731",
+    "longitude": "-8.946240",
+    "name": "MTJ-00088"
+  },
+  "472": {
+    "city": "Montijo",
+    "id": "472",
+    "latitude": "38.699043",
+    "longitude": "-8.9482549",
+    "name": "MTJ-00091"
+  },
+  "473": {
+    "city": "Montijo",
+    "id": "473",
+    "latitude": "38.665797",
+    "longitude": "-8.619700",
+    "name": "MTJ-00092"
+  },
+  "474": {
+    "city": "Montijo",
+    "id": "474",
+    "latitude": "38.71743",
+    "longitude": "-8.97213",
+    "name": "MTJ-00093"
+  },
+  "475": {
+    "city": "Montijo",
+    "id": "475",
+    "latitude": "38.7002255",
+    "longitude": "-8.92956742",
+    "name": "MTJ-00095"
+  },
+  "476": {
+    "city": "Montijo",
+    "id": "476",
+    "latitude": "38.699912",
+    "longitude": "-8.9535975",
+    "name": "MTJ-00090"
+  },
+  "477": {
+    "city": "Cascais",
+    "id": "477",
+    "latitude": "38.680878",
+    "longitude": "-9.325491",
+    "name": "CSC-00205"
+  },
+  "478": {
+    "city": "Santo Tirso",
+    "id": "478",
+    "latitude": "41.330962",
+    "longitude": "-8.495115",
+    "name": "STS-00036"
+  },
+  "479": {
+    "city": "Beja",
+    "id": "479",
+    "latitude": "38.01305571",
+    "longitude": "-7.865625",
+    "name": "BJA-00038"
+  },
+  "480": {
+    "city": "Beja",
+    "id": "480",
+    "latitude": "38.006611",
+    "longitude": "-7.862391",
+    "name": "BJA-00040"
+  },
+  "481": {
+    "city": "Cascais",
+    "id": "481",
+    "latitude": "38.712817",
+    "longitude": "-9.4135854",
+    "name": "CSC-00256"
+  },
+  "482": {
+    "city": "Cascais",
+    "id": "482",
+    "latitude": "38.704666",
+    "longitude": "-9.437795",
+    "name": "CSC-00273"
+  },
+  "483": {
+    "city": "Cascais",
+    "id": "483",
+    "latitude": "38.689063",
+    "longitude": "-9.356705",
+    "name": "CSC-00202"
+  },
+  "484": {
+    "city": "Cascais",
+    "id": "484",
+    "latitude": "38.7091207",
+    "longitude": "-9.4474308",
+    "name": "CSC-00282"
+  },
+  "485": {
+    "city": "Cascais",
+    "id": "485",
+    "latitude": "38.694333",
+    "longitude": "-9.366421",
+    "name": "CSC-00283"
+  },
+  "486": {
+    "city": "Cascais",
+    "id": "486",
+    "latitude": "38.716685",
+    "longitude": "-9.422428",
+    "name": "CSC-00284"
+  },
+  "487": {
+    "city": "Cascais",
+    "id": "487",
+    "latitude": "38.700427",
+    "longitude": "-9.423455",
+    "name": "CSC-00285"
+  },
+  "488": {
+    "city": "Cascais",
+    "id": "488",
+    "latitude": "38.697228",
+    "longitude": "-9.432129",
+    "name": "CSC-00286"
+  },
+  "489": {
+    "city": "Cascais",
+    "id": "489",
+    "latitude": "38.703626",
+    "longitude": "-9.391548",
+    "name": "CSC-00287"
+  },
+  "490": {
+    "city": "Cascais",
+    "id": "490",
+    "latitude": "38.710663",
+    "longitude": "-9.407370",
+    "name": "CSC-00288"
+  },
+  "491": {
+    "city": "Cascais",
+    "id": "491",
+    "latitude": "38.702241",
+    "longitude": "-9.431703",
+    "name": "CSC-00289"
+  },
+  "492": {
+    "city": "Cascais",
+    "id": "492",
+    "latitude": "38.694658",
+    "longitude": "-9.432041",
+    "name": "CSC-00290"
+  },
+  "493": {
+    "city": "Cascais",
+    "id": "493",
+    "latitude": "38.709572",
+    "longitude": "-9.434366",
+    "name": "CSC-00291"
+  },
+  "494": {
+    "city": "Cascais",
+    "id": "494",
+    "latitude": "38.705695",
+    "longitude": "-9.396997",
+    "name": "CSC-00292"
+  },
+  "495": {
+    "city": "Cascais",
+    "id": "495",
+    "latitude": "38.702046",
+    "longitude": "-9.380334",
+    "name": "CSC-00293"
+  },
+  "496": {
+    "city": "Cascais",
+    "id": "496",
+    "latitude": "38.717452",
+    "longitude": "-9.402763",
+    "name": "CSC-00294"
+  },
+  "497": {
+    "city": "Cascais",
+    "id": "497",
+    "latitude": "38.703855",
+    "longitude": "-9.337234",
+    "name": "CSC-00295"
+  },
+  "498": {
+    "city": "Cascais",
+    "id": "498",
+    "latitude": "38.687134",
+    "longitude": "-9.328936",
+    "name": "CSC-00296"
+  },
+  "499": {
+    "city": "Cascais",
+    "id": "499",
+    "latitude": "38.727681",
+    "longitude": "-9.325247",
+    "name": "CSC-00297"
+  },
+  "5": {
+    "city": "Loures",
+    "id": "5",
+    "latitude": "38.8216378",
+    "longitude": "-9.1759180",
+    "name": "LRS-00126"
+  },
+  "500": {
+    "city": "Cascais",
+    "id": "500",
+    "latitude": "38.706263",
+    "longitude": "-9.361915",
+    "name": "CSC-00300"
+  },
+  "501": {
+    "city": "Cascais",
+    "id": "501",
+    "latitude": "38.707215",
+    "longitude": "-9.346708",
+    "name": "CSC-00301"
+  },
+  "502": {
+    "city": "Cascais",
+    "id": "502",
+    "latitude": "38.727554",
+    "longitude": "-9.341122",
+    "name": "CSC-00302"
+  },
+  "503": {
+    "city": "Cascais",
+    "id": "503",
+    "latitude": "38.707863",
+    "longitude": "-9.422630",
+    "name": "CSC-00303"
+  },
+  "504": {
+    "city": "Cascais",
+    "id": "504",
+    "latitude": "38.688408",
+    "longitude": "-9.345760",
+    "name": "CSC-00304"
+  },
+  "505": {
+    "city": "Cascais",
+    "id": "505",
+    "latitude": "38.7068076",
+    "longitude": "-9.4057131",
+    "name": "CSC-00306"
+  },
+  "506": {
+    "city": "Cascais",
+    "id": "506",
+    "latitude": "38.705764",
+    "longitude": "-9.334844",
+    "name": "CSC-00326"
+  },
+  "507": {
+    "city": "Cascais",
+    "id": "507",
+    "latitude": "38.681337",
+    "longitude": "-9.329602",
+    "name": "CSC-00327"
+  },
+  "508": {
+    "city": "Cascais",
+    "id": "508",
+    "latitude": "38.686058",
+    "longitude": "-9.348396",
+    "name": "CSC-00307"
+  },
+  "509": {
+    "city": "Cascais",
+    "id": "509",
+    "latitude": "38.688804",
+    "longitude": "-9.338027",
+    "name": "CSC-00352"
+  },
+  "510": {
+    "city": "Cascais",
+    "id": "510",
+    "latitude": "38.6827345",
+    "longitude": "-9.3271612",
+    "name": "CSC-00355"
+  },
+  "511": {
+    "city": "Cascais",
+    "id": "511",
+    "latitude": "38.698124",
+    "longitude": "-9.361690",
+    "name": "CSC-00358"
+  },
+  "512": {
+    "city": "Cascais",
+    "id": "512",
+    "latitude": "38.700859",
+    "longitude": "-9.433414",
+    "name": "CSC-00359"
+  },
+  "513": {
+    "city": "Cascais",
+    "id": "513",
+    "latitude": "38.714066",
+    "longitude": "-9.324017",
+    "name": "CSC-00362"
+  },
+  "514": {
+    "city": "Cascais",
+    "id": "514",
+    "latitude": "38.693394",
+    "longitude": "-9.346966",
+    "name": "CSC-00365"
+  },
+  "515": {
+    "city": "Cascais",
+    "id": "515",
+    "latitude": "38.690256",
+    "longitude": "-9.360061",
+    "name": "CSC-00375"
+  },
+  "516": {
+    "city": "Cascais",
+    "id": "516",
+    "latitude": "38.704005",
+    "longitude": "-9.363238",
+    "name": "CSC-00381"
+  },
+  "517": {
+    "city": "Cascais",
+    "id": "517",
+    "latitude": "38.689128",
+    "longitude": "-9.329085",
+    "name": "CSC-00397"
+  },
+  "518": {
+    "city": "Cascais",
+    "id": "518",
+    "latitude": "38.705105",
+    "longitude": "-9.328833",
+    "name": "CSC-00398"
+  },
+  "519": {
+    "city": "Montijo",
+    "id": "519",
+    "latitude": "38.6798595",
+    "longitude": "-8.96450137",
+    "name": "MTJ-00056"
+  },
+  "520": {
+    "city": "Montijo",
+    "id": "520",
+    "latitude": "38.7029109",
+    "longitude": "-8.9508777",
+    "name": "MTJ-00062"
+  },
+  "521": {
+    "city": "Montijo",
+    "id": "521",
+    "latitude": "38.706518",
+    "longitude": "-8.962575",
+    "name": "MTJ-00083"
+  },
+  "522": {
+    "city": "Cascais",
+    "id": "522",
+    "latitude": "38.70243",
+    "longitude": "-9.42209",
+    "name": "CSC-00340"
+  },
+  "523": {
+    "city": "Cascais",
+    "id": "523",
+    "latitude": "38.706176",
+    "longitude": "-9.444815",
+    "name": "CSC-00305"
+  },
+  "524": {
+    "city": "Cascais",
+    "id": "524",
+    "latitude": "38.709187",
+    "longitude": "-9.350931",
+    "name": "CSC-00316"
+  },
+  "525": {
+    "city": "Cascais",
+    "id": "525",
+    "latitude": "38.701429",
+    "longitude": "-9.321006",
+    "name": "CSC-00399"
+  },
+  "526": {
+    "city": "Cascais",
+    "id": "526",
+    "latitude": "38.686434",
+    "longitude": "-9.324925",
+    "name": "CSC-00278"
+  },
+  "527": {
+    "city": "Cascais",
+    "id": "527",
+    "latitude": "38.701574",
+    "longitude": "-9.444921",
+    "name": "CSC-00308"
+  },
+  "528": {
+    "city": "Montijo",
+    "id": "528",
+    "latitude": "38.704225",
+    "longitude": "-8.9243596",
+    "name": "MTJ-00055"
+  },
+  "529": {
+    "city": "Montijo",
+    "id": "529",
+    "latitude": "38.71147",
+    "longitude": "-8.9746433",
+    "name": "MTJ-00085"
+  },
+  "530": {
+    "city": "Montijo",
+    "id": "530",
+    "latitude": "38.7185534",
+    "longitude": "-8.9712637",
+    "name": "MTJ-00094"
+  },
+  "531": {
+    "city": "Montijo",
+    "id": "531",
+    "latitude": "38.7125211",
+    "longitude": "-8.979948",
+    "name": "MTJ-00115"
+  },
+  "533": {
+    "city": "Cascais",
+    "id": "533",
+    "latitude": "38.692129",
+    "longitude": "-9.340997",
+    "name": "CSC-00203"
+  },
+  "534": {
+    "city": "Cascais",
+    "id": "534",
+    "latitude": "38.720057",
+    "longitude": "-9.462833",
+    "name": "CSC-00320"
+  },
+  "535": {
+    "city": "Cascais",
+    "id": "535",
+    "latitude": "38.696026",
+    "longitude": "-9.353406",
+    "name": "CSC-00204"
+  },
+  "536": {
+    "city": "Cascais",
+    "id": "536",
+    "latitude": "38.699822",
+    "longitude": "-9.322851",
+    "name": "CSC-00208"
+  },
+  "537": {
+    "city": "Cascais",
+    "id": "537",
+    "latitude": "38.699305",
+    "longitude": "-9.337606",
+    "name": "CSC-00209"
+  },
+  "538": {
+    "city": "Cascais",
+    "id": "538",
+    "latitude": "38.693075",
+    "longitude": "-9.335564",
+    "name": "CSC-00392"
+  },
+  "539": {
+    "city": "Cascais",
+    "id": "539",
+    "latitude": "38.690087",
+    "longitude": "-9.346036",
+    "name": "CSC-00328"
+  },
+  "540": {
+    "city": "Cascais",
+    "id": "540",
+    "latitude": "38.713355",
+    "longitude": "-9.424669",
+    "name": "CSC-00329"
+  },
+  "541": {
+    "city": "Cascais",
+    "id": "541",
+    "latitude": "38.706416",
+    "longitude": "-9.346066",
+    "name": "CSC-00243"
+  },
+  "542": {
+    "city": "Cabeceiras de Basto",
+    "id": "542",
+    "latitude": "41.512102777",
+    "longitude": "-7.991069444",
+    "name": "CBC-00015"
+  },
+  "543": {
+    "city": "São João da Madeira",
+    "id": "543",
+    "latitude": "40.897284",
+    "longitude": "-8.496269",
+    "name": "SJM-00033"
+  },
+  "544": {
+    "city": "Cascais",
+    "id": "544",
+    "latitude": "38.700791",
+    "longitude": "-9.326604",
+    "name": "CSC-00207"
+  },
+  "545": {
+    "city": "Cascais",
+    "id": "545",
+    "latitude": "38.711021",
+    "longitude": "-9.364664",
+    "name": "CSC-00322"
+  },
+  "546": {
+    "city": "Cascais",
+    "id": "546",
+    "latitude": "38.718712",
+    "longitude": "-9.434579",
+    "name": "CSC-00317"
+  },
+  "547": {
+    "city": "Cascais",
+    "id": "547",
+    "latitude": "38.700775",
+    "longitude": "-9.444983",
+    "name": "CSC-00333"
+  },
+  "548": {
+    "city": "Cascais",
+    "id": "548",
+    "latitude": "38.697400",
+    "longitude": "-9.446454",
+    "name": "CSC-00367"
+  },
+  "549": {
+    "city": "Cascais",
+    "id": "549",
+    "latitude": "38.709712",
+    "longitude": "-9.339174",
+    "name": "CSC-00313"
+  },
+  "550": {
+    "city": "Montijo",
+    "id": "550",
+    "latitude": "38.70973270",
+    "longitude": "-8.9717133",
+    "name": "MTJ-00098"
+  },
+  "551": {
+    "city": "Montijo",
+    "id": "551",
+    "latitude": "38.6785314",
+    "longitude": "-8.9682803",
+    "name": "MTJ-00099"
+  },
+  "552": {
+    "city": "Montijo",
+    "id": "552",
+    "latitude": "38.70632881",
+    "longitude": "-8.98397413",
+    "name": "MTJ-00100"
+  },
+  "553": {
+    "city": "Montijo",
+    "id": "553",
+    "latitude": "38.7039013",
+    "longitude": "-8.928151",
+    "name": "MTJ-00114"
+  },
+  "554": {
+    "city": "Cascais",
+    "id": "554",
+    "latitude": "38.733438",
+    "longitude": "-9.449864",
+    "name": "CSC-00335"
+  },
+  "555": {
+    "city": "Cascais",
+    "id": "555",
+    "latitude": "38.705791",
+    "longitude": "-9.433281",
+    "name": "CSC-00393"
+  },
+  "556": {
+    "city": "Cascais",
+    "id": "556",
+    "latitude": "38.689545",
+    "longitude": "-9.347902",
+    "name": "CSC-00360"
+  },
+  "557": {
+    "city": "Cascais",
+    "id": "557",
+    "latitude": "38.706588",
+    "longitude": "-9.403527",
+    "name": "CSC-00321"
+  },
+  "558": {
+    "city": "Cascais",
+    "id": "558",
+    "latitude": "38.705334",
+    "longitude": "-9.440409",
+    "name": "CSC-00368"
+  },
+  "559": {
+    "city": "Cascais",
+    "id": "559",
+    "latitude": "38.702817",
+    "longitude": "-9.429654",
+    "name": "CSC-00310"
+  },
+  "560": {
+    "city": "Cascais",
+    "id": "560",
+    "latitude": "38.703596",
+    "longitude": "-9.432680",
+    "name": "CSC-00334"
+  },
+  "561": {
+    "city": "Cascais",
+    "id": "561",
+    "latitude": "38.706633",
+    "longitude": "-9.385252",
+    "name": "CSC-00350"
+  },
+  "562": {
+    "city": "Beja",
+    "id": "562",
+    "latitude": "38.019917",
+    "longitude": "-7.87232",
+    "name": "BJA-00036"
+  },
+  "563": {
+    "city": "Beja",
+    "id": "563",
+    "latitude": "38.01880",
+    "longitude": "-7.867196",
+    "name": "BJA-00060"
+  },
+  "564": {
+    "city": "Beja",
+    "id": "564",
+    "latitude": "37.935766",
+    "longitude": "-7.77641292",
+    "name": "BJA-00061"
+  },
+  "565": {
+    "city": "Cascais",
+    "id": "565",
+    "latitude": "38.711385",
+    "longitude": "-9.409047",
+    "name": "CSC-00356"
+  },
+  "566": {
+    "city": "Cascais",
+    "id": "566",
+    "latitude": "38.713611",
+    "longitude": "-9.405210",
+    "name": "CSC-00372"
+  },
+  "567": {
+    "city": "Cascais",
+    "id": "567",
+    "latitude": "38.701351",
+    "longitude": "-9.3853125",
+    "name": "CSC-00377"
+  },
+  "568": {
+    "city": "Cascais",
+    "id": "568",
+    "latitude": "38.724122",
+    "longitude": "-9.382052",
+    "name": "CSC-00354"
+  },
+  "569": {
+    "city": "Cascais",
+    "id": "569",
+    "latitude": "38.708526",
+    "longitude": "-9.403841",
+    "name": "CSC-00385"
+  },
+  "570": {
+    "city": "Cascais",
+    "id": "570",
+    "latitude": "38.696914",
+    "longitude": "-9.350590",
+    "name": "CSC-00386"
+  },
+  "571": {
+    "city": "Cascais",
+    "id": "571",
+    "latitude": "38.702767",
+    "longitude": "-9.361884",
+    "name": "CSC-00388"
+  },
+  "572": {
+    "city": "Cascais",
+    "id": "572",
+    "latitude": "38.684817",
+    "longitude": "-9.324954",
+    "name": "CSC-00396"
+  },
+  "573": {
+    "city": "Montijo",
+    "id": "573",
+    "latitude": "38.68457",
+    "longitude": "-8.6110503",
+    "name": "MTJ-00087"
+  },
+  "574": {
+    "city": "Montijo",
+    "id": "574",
+    "latitude": "38.7050785",
+    "longitude": "-8.9648285",
+    "name": "MTJ-00112"
+  },
+  "575": {
+    "city": "Montijo",
+    "id": "575",
+    "latitude": "38.698995",
+    "longitude": "-8.9489053",
+    "name": "MTJ-00113"
+  },
+  "576": {
+    "city": "Cascais",
+    "id": "576",
+    "latitude": "38.711186",
+    "longitude": "-9.326190",
+    "name": "CSC-00237"
+  },
+  "577": {
+    "city": "Cascais",
+    "id": "577",
+    "latitude": "38.712272",
+    "longitude": "-9.420532",
+    "name": "CSC-00309"
+  },
+  "578": {
+    "city": "Cascais",
+    "id": "578",
+    "latitude": "38.717476",
+    "longitude": "-9.416702",
+    "name": "CSC-00314"
+  },
+  "579": {
+    "city": "Cascais",
+    "id": "579",
+    "latitude": "38.696822",
+    "longitude": "-9.368281",
+    "name": "CSC-00376"
+  },
+  "580": {
+    "city": "Cascais",
+    "id": "580",
+    "latitude": "38.707639",
+    "longitude": "-9.351348",
+    "name": "CSC-00379"
+  },
+  "581": {
+    "city": "Cascais",
+    "id": "581",
+    "latitude": "38.699046",
+    "longitude": "-9.442668",
+    "name": "CSC-00383"
+  },
+  "582": {
+    "city": "Cascais",
+    "id": "582",
+    "latitude": "38.698188",
+    "longitude": "-9.365311",
+    "name": "CSC-00387"
+  },
+  "583": {
+    "city": "Cascais",
+    "id": "583",
+    "latitude": "38.729998",
+    "longitude": "-9.325070",
+    "name": "CSC-00390"
+  },
+  "584": {
+    "city": "Cascais",
+    "id": "584",
+    "latitude": "38.740754",
+    "longitude": "-9.313533",
+    "name": "CSC-00402"
+  },
+  "585": {
+    "city": "Cascais",
+    "id": "585",
+    "latitude": "38.696928",
+    "longitude": "-9.330079",
+    "name": "CSC-00395"
+  },
+  "586": {
+    "city": "Cascais",
+    "id": "586",
+    "latitude": "38.694096",
+    "longitude": "-9.348812",
+    "name": "CSC-00315"
+  },
+  "587": {
+    "city": "Cascais",
+    "id": "587",
+    "latitude": "38.713327",
+    "longitude": "-9.331565",
+    "name": "CSC-00318"
+  },
+  "588": {
+    "city": "Cascais",
+    "id": "588",
+    "latitude": "38.716741",
+    "longitude": "-9.329477",
+    "name": "CSC-00325"
+  },
+  "589": {
+    "city": "Cascais",
+    "id": "589",
+    "latitude": "38.745143",
+    "longitude": "-9.380425",
+    "name": "CSC-00330"
+  },
+  "590": {
+    "city": "Cascais",
+    "id": "590",
+    "latitude": "38.743297",
+    "longitude": "-9.388806",
+    "name": "CSC-00331"
+  },
+  "591": {
+    "city": "Cascais",
+    "id": "591",
+    "latitude": "38.697599",
+    "longitude": "-9.442852",
+    "name": "CSC-00332"
+  },
+  "592": {
+    "city": "Cascais",
+    "id": "592",
+    "latitude": "38.714680",
+    "longitude": "-9.409220",
+    "name": "CSC-00344"
+  },
+  "593": {
+    "city": "Cascais",
+    "id": "593",
+    "latitude": "38.736030",
+    "longitude": "-9.402356",
+    "name": "CSC-00371"
+  },
+  "594": {
+    "city": "Cascais",
+    "id": "594",
+    "latitude": "38.710835",
+    "longitude": "-9.328373",
+    "name": "CSC-00373"
+  },
+  "595": {
+    "city": "Cascais",
+    "id": "595",
+    "latitude": "38.709329",
+    "longitude": "-9.340293",
+    "name": "CSC-00374"
+  },
+  "596": {
+    "city": "Cascais",
+    "id": "596",
+    "latitude": "38.711333",
+    "longitude": "-9.336600",
+    "name": "CSC-00312"
+  },
+  "597": {
+    "city": "Cascais",
+    "id": "597",
+    "latitude": "38.702153",
+    "longitude": "-9.325837",
+    "name": "CSC-00391"
+  },
+  "598": {
+    "city": "Cascais",
+    "id": "598",
+    "latitude": "38.699326",
+    "longitude": "-9.321622",
+    "name": "CSC-00401"
+  },
+  "599": {
+    "city": "Cascais",
+    "id": "599",
+    "latitude": "38.702236",
+    "longitude": "-9.354271",
+    "name": "CSC-00319"
+  },
+  "6": {
+    "city": "Loures",
+    "id": "6",
+    "latitude": "38.8216235",
+    "longitude": "-9.1759581",
+    "name": "LRS-00127"
+  },
+  "600": {
+    "city": "Cascais",
+    "id": "600",
+    "latitude": "38.715684",
+    "longitude": "-9.329277",
+    "name": "CSC-00347"
+  },
+  "601": {
+    "city": "Cascais",
+    "id": "601",
+    "latitude": "38.700811",
+    "longitude": "-9.383506",
+    "name": "CSC-00349"
+  },
+  "602": {
+    "city": "Cascais",
+    "id": "602",
+    "latitude": "38.722157",
+    "longitude": "-9.347376",
+    "name": "CSC-00324"
+  },
+  "603": {
+    "city": "Cascais",
+    "id": "603",
+    "latitude": "38.717492",
+    "longitude": "-9.330920",
+    "name": "CSC-00346"
+  },
+  "604": {
+    "city": "Cascais",
+    "id": "604",
+    "latitude": "38.678235",
+    "longitude": "-9.330937",
+    "name": "CSC-00439"
+  },
+  "605": {
+    "city": "Cascais",
+    "id": "605",
+    "latitude": "38.735537",
+    "longitude": "-9.368278",
+    "name": "CSC-00445"
+  },
+  "606": {
+    "city": "Cascais",
+    "id": "606",
+    "latitude": "38.739236",
+    "longitude": "-9.360827",
+    "name": "CSC-00465"
+  },
+  "607": {
+    "city": "Cascais",
+    "id": "607",
+    "latitude": "38.6861",
+    "longitude": "-9.345658",
+    "name": "CSC-00473"
+  },
+  "608": {
+    "city": "Cascais",
+    "id": "608",
+    "latitude": "38.725287",
+    "longitude": "-9.330627",
+    "name": "CSC-00490"
+  },
+  "609": {
+    "city": "Cascais",
+    "id": "609",
+    "latitude": "38.729642",
+    "longitude": "-9.410428",
+    "name": "CSC-00507"
+  },
+  "610": {
+    "city": "Cascais",
+    "id": "610",
+    "latitude": "38.6962489",
+    "longitude": "-9.3650052",
+    "name": "CSC-00348"
+  },
+  "611": {
+    "city": "Cascais",
+    "id": "611",
+    "latitude": "38.702459",
+    "longitude": "-9.440596",
+    "name": "CSC-00366"
+  },
+  "612": {
+    "city": "Cascais",
+    "id": "612",
+    "latitude": "38.733145",
+    "longitude": "-9.406181",
+    "name": "CSC-00370"
+  },
+  "613": {
+    "city": "Cascais",
+    "id": "613",
+    "latitude": "38.715153",
+    "longitude": "-9.382801",
+    "name": "CSC-00394"
+  },
+  "614": {
+    "city": "Cascais",
+    "id": "614",
+    "latitude": "38.700100",
+    "longitude": "-9.321896",
+    "name": "CSC-00400"
+  },
+  "615": {
+    "city": "Cascais",
+    "id": "615",
+    "latitude": "38.713444",
+    "longitude": "-9.417750",
+    "name": "CSC-00434"
+  },
+  "616": {
+    "city": "Cascais",
+    "id": "616",
+    "latitude": "38.711376",
+    "longitude": "-9.416161",
+    "name": "CSC-00471"
+  },
+  "617": {
+    "city": "Cascais",
+    "id": "617",
+    "latitude": "38.739480",
+    "longitude": "-9.388065",
+    "name": "CSC-00476"
+  },
+  "618": {
+    "city": "Cascais",
+    "id": "618",
+    "latitude": "38.720428",
+    "longitude": "-9.350670",
+    "name": "CSC-00480"
+  },
+  "619": {
+    "city": "Cascais",
+    "id": "619",
+    "latitude": "38.686704",
+    "longitude": "-9.327196",
+    "name": "CSC-00501"
+  },
+  "620": {
+    "city": "Cascais",
+    "id": "620",
+    "latitude": "38.699790",
+    "longitude": "-9.380389",
+    "name": "CSC-00353"
+  },
+  "621": {
+    "city": "Cascais",
+    "id": "621",
+    "latitude": "38.716648",
+    "longitude": "-9.414858",
+    "name": "CSC-00384"
+  },
+  "622": {
+    "city": "Cascais",
+    "id": "622",
+    "latitude": "38.701368",
+    "longitude": "-9.335097",
+    "name": "CSC-00443"
+  },
+  "623": {
+    "city": "Cascais",
+    "id": "623",
+    "latitude": "38.698168",
+    "longitude": "-9.329801",
+    "name": "CSC-00448"
+  },
+  "624": {
+    "city": "Cascais",
+    "id": "624",
+    "latitude": "38.702107",
+    "longitude": "-9.437514",
+    "name": "CSC-00488"
+  },
+  "625": {
+    "city": "Cascais",
+    "id": "625",
+    "latitude": "38.686000",
+    "longitude": "-9.352194",
+    "name": "CSC-00506"
+  },
+  "626": {
+    "city": "Cascais",
+    "id": "626",
+    "latitude": "38.685645",
+    "longitude": "-9.324731",
+    "name": "CSC-00509"
+  },
+  "627": {
+    "city": "Montijo",
+    "id": "627",
+    "latitude": "38.712600",
+    "longitude": "-8.956650",
+    "name": "MTJ-00111"
+  },
+  "628": {
+    "city": "Cascais",
+    "id": "628",
+    "latitude": "38.721028",
+    "longitude": "-9.346514",
+    "name": "CSC-00403"
+  },
+  "629": {
+    "city": "Cascais",
+    "id": "629",
+    "latitude": "38.746650",
+    "longitude": "-9.390011",
+    "name": "CSC-00408"
+  },
+  "630": {
+    "city": "Cascais",
+    "id": "630",
+    "latitude": "38.706600",
+    "longitude": "-9.429814",
+    "name": "CSC-00433"
+  },
+  "631": {
+    "city": "Cascais",
+    "id": "631",
+    "latitude": "38.705788",
+    "longitude": "-9.385872",
+    "name": "CSC-00494"
+  },
+  "632": {
+    "city": "Cascais",
+    "id": "632",
+    "latitude": "38.705258",
+    "longitude": "-9.386760",
+    "name": "CSC-00437"
+  },
+  "633": {
+    "city": "Cascais",
+    "id": "633",
+    "latitude": "38.697595",
+    "longitude": "-9.372593",
+    "name": "CSC-00453"
+  },
+  "634": {
+    "city": "Cascais",
+    "id": "634",
+    "latitude": "38.706398",
+    "longitude": "-9.395743",
+    "name": "CSC-00491"
+  },
+  "635": {
+    "city": "Cascais",
+    "id": "635",
+    "latitude": "38.700972",
+    "longitude": "-9.375472",
+    "name": "CSC-00504"
+  },
+  "636": {
+    "city": "Cabeceiras de Basto",
+    "id": "636",
+    "latitude": "41.512938888",
+    "longitude": "-7.993847222",
+    "name": "CBC-00013"
+  },
+  "637": {
+    "city": "Cascais",
+    "id": "637",
+    "latitude": "38.726494",
+    "longitude": "-9.330707",
+    "name": "CSC-00311"
+  },
+  "638": {
+    "city": "Cascais",
+    "id": "638",
+    "latitude": "38.706984",
+    "longitude": "-9.351528",
+    "name": "CSC-00351"
+  },
+  "639": {
+    "city": "Cascais",
+    "id": "639",
+    "latitude": "38.723575",
+    "longitude": "-9.411197",
+    "name": "CSC-00428"
+  },
+  "640": {
+    "city": "Cascais",
+    "id": "640",
+    "latitude": "38.704279",
+    "longitude": "-9.409664",
+    "name": "CSC-00442"
+  },
+  "641": {
+    "city": "Cascais",
+    "id": "641",
+    "latitude": "38.707198",
+    "longitude": "-9.388105",
+    "name": "CSC-00449"
+  },
+  "642": {
+    "city": "Cascais",
+    "id": "642",
+    "latitude": "38.717104",
+    "longitude": "-9.432309",
+    "name": "CSC-00466"
+  },
+  "643": {
+    "city": "Montijo",
+    "id": "643",
+    "latitude": "38.7109858",
+    "longitude": "-8.981649",
+    "name": "MTJ-00051"
+  },
+  "644": {
+    "city": "Cascais",
+    "id": "644",
+    "latitude": "38.691311",
+    "longitude": "-9.358696",
+    "name": "CSC-00451"
+  },
+  "645": {
+    "city": "Cascais",
+    "id": "645",
+    "latitude": "38.701182",
+    "longitude": "-9.355548",
+    "name": "CSC-00454"
+  },
+  "646": {
+    "city": "Cascais",
+    "id": "646",
+    "latitude": "38.703164",
+    "longitude": "-9.324972",
+    "name": "CSC-00455"
+  },
+  "647": {
+    "city": "Cascais",
+    "id": "647",
+    "latitude": "38.700602",
+    "longitude": "-9.380905",
+    "name": "CSC-00459"
+  },
+  "648": {
+    "city": "Cascais",
+    "id": "648",
+    "latitude": "38.716987",
+    "longitude": "-9.405866",
+    "name": "CSC-00469"
+  },
+  "649": {
+    "city": "Cascais",
+    "id": "649",
+    "latitude": "38.691330",
+    "longitude": "-9.358871",
+    "name": "CSC-00452"
+  },
+  "650": {
+    "city": "Cascais",
+    "id": "650",
+    "latitude": "38.703746",
+    "longitude": "-9.323784",
+    "name": "CSC-00483"
+  },
+  "651": {
+    "city": "Cascais",
+    "id": "651",
+    "latitude": "38.689191",
+    "longitude": "-9.343156",
+    "name": "CSC-00450"
+  },
+  "652": {
+    "city": "Cascais",
+    "id": "652",
+    "latitude": "38.689896",
+    "longitude": "-9.351037",
+    "name": "CSC-00470"
+  },
+  "653": {
+    "city": "Cascais",
+    "id": "653",
+    "latitude": "38.735031",
+    "longitude": "-9.391289",
+    "name": "CSC-00406"
+  },
+  "654": {
+    "city": "Cascais",
+    "id": "654",
+    "latitude": "38.727979",
+    "longitude": "-9.411596",
+    "name": "CSC-00409"
+  },
+  "655": {
+    "city": "Cascais",
+    "id": "655",
+    "latitude": "38.699897",
+    "longitude": "-9.339812",
+    "name": "CSC-00430"
+  },
+  "656": {
+    "city": "Cascais",
+    "id": "656",
+    "latitude": "38.685414",
+    "longitude": "-9.352778",
+    "name": "CSC-00446"
+  },
+  "657": {
+    "city": "Cascais",
+    "id": "657",
+    "latitude": "38.704323",
+    "longitude": "-9.379328",
+    "name": "CSC-00458"
+  },
+  "658": {
+    "city": "Cascais",
+    "id": "658",
+    "latitude": "38.693116",
+    "longitude": "-9.346841",
+    "name": "CSC-00462"
+  },
+  "659": {
+    "city": "Cascais",
+    "id": "659",
+    "latitude": "38.737120",
+    "longitude": "-9.341684",
+    "name": "CSC-00464"
+  },
+  "660": {
+    "city": "Cascais",
+    "id": "660",
+    "latitude": "38.694967",
+    "longitude": "-9.335220",
+    "name": "CSC-00479"
+  },
+  "661": {
+    "city": "Cascais",
+    "id": "661",
+    "latitude": "38.707389",
+    "longitude": "-9.431278",
+    "name": "CSC-00404"
+  },
+  "662": {
+    "city": "Cascais",
+    "id": "662",
+    "latitude": "38.706233",
+    "longitude": "-9.424612",
+    "name": "CSC-00495"
+  },
+  "663": {
+    "city": "Cascais",
+    "id": "663",
+    "latitude": "38.690651",
+    "longitude": "-9.425019",
+    "name": "CSC-00498"
+  },
+  "664": {
+    "city": "Cascais",
+    "id": "664",
+    "latitude": "38.704417",
+    "longitude": "-9.428222",
+    "name": "CSC-00499"
+  },
+  "665": {
+    "city": "Cascais",
+    "id": "665",
+    "latitude": "38.684274",
+    "longitude": "-9.327774",
+    "name": "CSC-00361"
+  },
+  "666": {
+    "city": "Cascais",
+    "id": "666",
+    "latitude": "38.706626",
+    "longitude": "-9.385267",
+    "name": "CSC-00378"
+  },
+  "667": {
+    "city": "Cascais",
+    "id": "667",
+    "latitude": "38.724748",
+    "longitude": "-9.443067",
+    "name": "CSC-00447"
+  },
+  "668": {
+    "city": "Cascais",
+    "id": "668",
+    "latitude": "38.708406",
+    "longitude": "-9.377297",
+    "name": "CSC-00461"
+  },
+  "669": {
+    "city": "Cascais",
+    "id": "669",
+    "latitude": "38.70474",
+    "longitude": "-9.35637",
+    "name": "CSC-00472"
+  },
+  "670": {
+    "city": "Cascais",
+    "id": "670",
+    "latitude": "38.726613",
+    "longitude": "-9.329297",
+    "name": "CSC-00474"
+  },
+  "671": {
+    "city": "Cascais",
+    "id": "671",
+    "latitude": "38.705834",
+    "longitude": "-9.382044",
+    "name": "CSC-00475"
+  },
+  "672": {
+    "city": "Cascais",
+    "id": "672",
+    "latitude": "38.733225",
+    "longitude": "-9.451719",
+    "name": "CSC-00485"
+  },
+  "673": {
+    "city": "Cascais",
+    "id": "673",
+    "latitude": "38.708539",
+    "longitude": "-9.396491",
+    "name": "CSC-00486"
+  },
+  "674": {
+    "city": "Cascais",
+    "id": "674",
+    "latitude": "38.713374",
+    "longitude": "-9.336981",
+    "name": "CSC-00496"
+  },
+  "675": {
+    "city": "Cascais",
+    "id": "675",
+    "latitude": "38.701485",
+    "longitude": "-9.375284",
+    "name": "CSC-00508"
+  },
+  "676": {
+    "city": "Beja",
+    "id": "676",
+    "latitude": "38.006931",
+    "longitude": "-7.857627",
+    "name": "BJA-00045"
+  },
+  "677": {
+    "city": "Cascais",
+    "id": "677",
+    "latitude": "38.708597",
+    "longitude": "-9.396579",
+    "name": "CSC-00487"
+  },
+  "678": {
+    "city": "Cascais",
+    "id": "678",
+    "latitude": "38.698790",
+    "longitude": "-9.427648",
+    "name": "CSC-00369"
+  },
+  "679": {
+    "city": "Cascais",
+    "id": "679",
+    "latitude": "38.707613",
+    "longitude": "-9.356085",
+    "name": "CSC-00380"
+  },
+  "680": {
+    "city": "Cascais",
+    "id": "680",
+    "latitude": "38.696015",
+    "longitude": "-9.425412",
+    "name": "CSC-00382"
+  },
+  "681": {
+    "city": "Cascais",
+    "id": "681",
+    "latitude": "38.732317",
+    "longitude": "-9.408317",
+    "name": "CSC-00456"
+  },
+  "682": {
+    "city": "Cascais",
+    "id": "682",
+    "latitude": "38.729706",
+    "longitude": "-9.409497",
+    "name": "CSC-00457"
+  },
+  "683": {
+    "city": "Cascais",
+    "id": "683",
+    "latitude": "38.699579",
+    "longitude": "-9.344637",
+    "name": "CSC-00429"
+  },
+  "684": {
+    "city": "Cascais",
+    "id": "684",
+    "latitude": "38.679438",
+    "longitude": "-9.333321",
+    "name": "CSC-00438"
+  },
+  "685": {
+    "city": "Cascais",
+    "id": "685",
+    "latitude": "38.706473",
+    "longitude": "-9.373351",
+    "name": "CSC-00482"
+  },
+  "686": {
+    "city": "Cascais",
+    "id": "686",
+    "latitude": "38.699176",
+    "longitude": "-9.381966",
+    "name": "CSC-00477"
+  },
+  "687": {
+    "city": "Cascais",
+    "id": "687",
+    "latitude": "38.705278",
+    "longitude": "-9.353436",
+    "name": "CSC-00478"
+  },
+  "688": {
+    "city": "Cascais",
+    "id": "688",
+    "latitude": "38.708371",
+    "longitude": "-9.404695",
+    "name": "CSC-00357"
+  },
+  "689": {
+    "city": "Cascais",
+    "id": "689",
+    "latitude": "38.703658",
+    "longitude": "-9.415158",
+    "name": "CSC-00405"
+  },
+  "690": {
+    "city": "Cascais",
+    "id": "690",
+    "latitude": "38.695140",
+    "longitude": "-9.339368",
+    "name": "CSC-00497"
+  },
+  "691": {
+    "city": "Olhão",
+    "id": "691",
+    "latitude": "37.02520",
+    "longitude": "-7.84169",
+    "name": "OLH-00053"
+  },
+  "692": {
+    "city": "Olhão",
+    "id": "692",
+    "latitude": "37.02499",
+    "longitude": "-7.85027",
+    "name": "OLH-00029"
+  },
+  "693": {
+    "city": "Peso da Régua",
+    "id": "693",
+    "latitude": "41.163000",
+    "longitude": "-7.803278",
+    "name": "PRG-00011"
+  },
+  "694": {
+    "city": "Peso da Régua",
+    "id": "694",
+    "latitude": "41.157861",
+    "longitude": "-7.777972",
+    "name": "PRG-00013"
+  },
+  "695": {
+    "city": "Cascais",
+    "id": "695",
+    "latitude": "38.723661",
+    "longitude": "-9.343464",
+    "name": "CSC-00505"
+  },
+  "696": {
+    "city": "Olhão",
+    "id": "696",
+    "latitude": "37.04290",
+    "longitude": "-7.83430",
+    "name": "OLH-00051"
+  },
+  "697": {
+    "city": "Moita",
+    "id": "697",
+    "latitude": "38.648739",
+    "longitude": "-9.026294",
+    "name": "MTA-00034"
+  },
+  "698": {
+    "city": "Moita",
+    "id": "698",
+    "latitude": "38.640833",
+    "longitude": "-9.004725",
+    "name": "MTA-00036"
+  },
+  "699": {
+    "city": "Moita",
+    "id": "699",
+    "latitude": "38.645128",
+    "longitude": "-8.996196",
+    "name": "MTA-00052"
+  },
+  "7": {
+    "city": "Lisboa",
+    "id": "7",
+    "latitude": "38.773518",
+    "longitude": "-9.096882",
+    "name": "MOBI-LSB-00712"
+  },
+  "700": {
+    "city": "Moita",
+    "id": "700",
+    "latitude": "38.651962",
+    "longitude": "-8.986374",
+    "name": "MTA-00056"
+  },
+  "701": {
+    "city": "Moita",
+    "id": "701",
+    "latitude": "38.649574",
+    "longitude": "-8.992323",
+    "name": "MTA-00061"
+  },
+  "702": {
+    "city": "Moita",
+    "id": "702",
+    "latitude": "38.655899",
+    "longitude": "-8.988023",
+    "name": "MTA-00062"
+  },
+  "703": {
+    "city": "Moita",
+    "id": "703",
+    "latitude": "38.651053",
+    "longitude": "-8.989734",
+    "name": "MTA-00091"
+  },
+  "704": {
+    "city": "Moita",
+    "id": "704",
+    "latitude": "38.652817",
+    "longitude": "-9.005902",
+    "name": "MTA-00038"
+  },
+  "705": {
+    "city": "Cascais",
+    "id": "705",
+    "latitude": "38.701077",
+    "longitude": "-9.438311",
+    "name": "CSC-00440"
+  },
+  "706": {
+    "city": "Cascais",
+    "id": "706",
+    "latitude": "38.719219",
+    "longitude": "-9.331220",
+    "name": "CSC-00463"
+  },
+  "707": {
+    "city": "Moita",
+    "id": "707",
+    "latitude": "38.653410",
+    "longitude": "-8.990627",
+    "name": "MTA-00055"
+  },
+  "708": {
+    "city": "Moita",
+    "id": "708",
+    "latitude": "38.652337",
+    "longitude": "-8.991796",
+    "name": "MTA-00064"
+  },
+  "709": {
+    "city": "Moita",
+    "id": "709",
+    "latitude": "38.651152",
+    "longitude": "-9.026932",
+    "name": "MTA-00042"
+  },
+  "710": {
+    "city": "Moita",
+    "id": "710",
+    "latitude": "38.653081",
+    "longitude": "-8.994191",
+    "name": "MTA-00047"
+  },
+  "711": {
+    "city": "Moita",
+    "id": "711",
+    "latitude": "38.657976",
+    "longitude": "-8.991502",
+    "name": "MTA-00053"
+  },
+  "712": {
+    "city": "Moita",
+    "id": "712",
+    "latitude": "38.656941",
+    "longitude": "-8.994479",
+    "name": "MTA-00060"
+  },
+  "713": {
+    "city": "Moita",
+    "id": "713",
+    "latitude": "38.658158",
+    "longitude": "-9.039956",
+    "name": "MTA-00070"
+  },
+  "714": {
+    "city": "Moita",
+    "id": "714",
+    "latitude": "38.653665",
+    "longitude": "-9.040217",
+    "name": "MTA-00085"
+  },
+  "715": {
+    "city": "Cascais",
+    "id": "715",
+    "latitude": "38.711777",
+    "longitude": "-9.404777",
+    "name": "CSC-00468"
+  },
+  "716": {
+    "city": "Moita",
+    "id": "716",
+    "latitude": "38.677247",
+    "longitude": "-9.010268",
+    "name": "MTA-00028"
+  },
+  "717": {
+    "city": "Moita",
+    "id": "717",
+    "latitude": "38.647566",
+    "longitude": "-9.024939",
+    "name": "MTA-00033"
+  },
+  "718": {
+    "city": "Moita",
+    "id": "718",
+    "latitude": "38.651742",
+    "longitude": "-9.027485",
+    "name": "MTA-00035"
+  },
+  "719": {
+    "city": "Moita",
+    "id": "719",
+    "latitude": "38.649038",
+    "longitude": "-9.022165",
+    "name": "MTA-00044"
+  },
+  "720": {
+    "city": "Moita",
+    "id": "720",
+    "latitude": "38.665640",
+    "longitude": "-9.045562",
+    "name": "MTA-00049"
+  },
+  "721": {
+    "city": "Moita",
+    "id": "721",
+    "latitude": "38.652824",
+    "longitude": "-8.988651",
+    "name": "MTA-00059"
+  },
+  "722": {
+    "city": "Moita",
+    "id": "722",
+    "latitude": "38.647683",
+    "longitude": "-8.986808",
+    "name": "MTA-00066"
+  },
+  "723": {
+    "city": "Moita",
+    "id": "723",
+    "latitude": "38.665190",
+    "longitude": "-9.045178",
+    "name": "MTA-00071"
+  },
+  "724": {
+    "city": "Moita",
+    "id": "724",
+    "latitude": "38.658618",
+    "longitude": "-9.044085",
+    "name": "MTA-00079"
+  },
+  "725": {
+    "city": "Moita",
+    "id": "725",
+    "latitude": "38.658662",
+    "longitude": "-8.992912",
+    "name": "MTA-00092"
+  },
+  "726": {
+    "city": "Moita",
+    "id": "726",
+    "latitude": "38.6539206",
+    "longitude": "-8.9845587",
+    "name": "MTA-00093"
+  },
+  "727": {
+    "city": "Moita",
+    "id": "727",
+    "latitude": "38.655340",
+    "longitude": "-8.989454",
+    "name": "MTA-00097"
+  },
+  "728": {
+    "city": "Peso da Régua",
+    "id": "728",
+    "latitude": "41.161306",
+    "longitude": "-7.778972",
+    "name": "PRG-00008"
+  },
+  "729": {
+    "city": "Peso da Régua",
+    "id": "729",
+    "latitude": "41.159611",
+    "longitude": "-7.786861",
+    "name": "PRG-00010"
+  },
+  "730": {
+    "city": "Peso da Régua",
+    "id": "730",
+    "latitude": "41.166667",
+    "longitude": "-7.803806",
+    "name": "PRG-00012"
+  },
+  "731": {
+    "city": "Peso da Régua",
+    "id": "731",
+    "latitude": "41.170917",
+    "longitude": "-7.805250",
+    "name": "PRG-00015"
+  },
+  "732": {
+    "city": "Peso da Régua",
+    "id": "732",
+    "latitude": "41.169306",
+    "longitude": "-7.799278",
+    "name": "PRG-00016"
+  },
+  "733": {
+    "city": "Cascais",
+    "id": "733",
+    "latitude": "38.70242",
+    "longitude": "-9.42210",
+    "name": "CSC-00341"
+  },
+  "735": {
+    "city": "Olhão",
+    "id": "735",
+    "latitude": "37.02811",
+    "longitude": "-7.84588",
+    "name": "OLH-00049"
+  },
+  "736": {
+    "city": "Estremoz",
+    "id": "736",
+    "latitude": "38.835341",
+    "longitude": "-7.512102",
+    "name": "ETZ-00031"
+  },
+  "737": {
+    "city": "Cascais",
+    "id": "737",
+    "latitude": "38.740611",
+    "longitude": "-9.314240",
+    "name": "CSC-00460"
+  },
+  "738": {
+    "city": "Cascais",
+    "id": "738",
+    "latitude": "38.737919",
+    "longitude": "-9.310894",
+    "name": "CSC-00484"
+  },
+  "739": {
+    "city": "Moita",
+    "id": "739",
+    "latitude": "38.653676",
+    "longitude": "-9.019478",
+    "name": "MTA-00037"
+  },
+  "740": {
+    "city": "Peso da Régua",
+    "id": "740",
+    "latitude": "41.165944",
+    "longitude": "-7.783000",
+    "name": "PRG-00014"
+  },
+  "741": {
+    "city": "Moita",
+    "id": "741",
+    "latitude": "38.654532",
+    "longitude": "-8.988453",
+    "name": "MTA-00057"
+  },
+  "742": {
+    "city": "Moita",
+    "id": "742",
+    "latitude": "38.651956",
+    "longitude": "-8.989594",
+    "name": "MTA-00058"
+  },
+  "743": {
+    "city": "Moita",
+    "id": "743",
+    "latitude": "38.647157",
+    "longitude": "-9.041095",
+    "name": "MTA-00088"
+  },
+  "744": {
+    "city": "Cascais",
+    "id": "744",
+    "latitude": "38.701125",
+    "longitude": "-9.414340",
+    "name": "CSC-00431"
+  },
+  "745": {
+    "city": "Moita",
+    "id": "745",
+    "latitude": "38.649898",
+    "longitude": "-9.040889",
+    "name": "MTA-00069"
+  },
+  "746": {
+    "city": "Moita",
+    "id": "746",
+    "latitude": "38.662667",
+    "longitude": "-9.047611",
+    "name": "MTA-00072"
+  },
+  "747": {
+    "city": "Olhão",
+    "id": "747",
+    "latitude": "37.02442",
+    "longitude": "-7.83683",
+    "name": "OLH-00055"
+  },
+  "748": {
+    "city": "Peso da Régua",
+    "id": "748",
+    "latitude": "41.164083",
+    "longitude": "-7.789972",
+    "name": "PRG-00009"
+  },
+  "749": {
+    "city": "Moita",
+    "id": "749",
+    "latitude": "38.654977",
+    "longitude": "-9.0264408",
+    "name": "MTA-00040"
+  },
+  "750": {
+    "city": "Moita",
+    "id": "750",
+    "latitude": "38.662583",
+    "longitude": "-9.044686",
+    "name": "MTA-00048"
+  },
+  "751": {
+    "city": "Moita",
+    "id": "751",
+    "latitude": "38.656996",
+    "longitude": "-8.993366",
+    "name": "MTA-00054"
+  },
+  "752": {
+    "city": "Moita",
+    "id": "752",
+    "latitude": "38.660285",
+    "longitude": "-9.046567",
+    "name": "MTA-00075"
+  },
+  "753": {
+    "city": "Moita",
+    "id": "753",
+    "latitude": "38.654938",
+    "longitude": "-9.044753",
+    "name": "MTA-00083"
+  },
+  "754": {
+    "city": "Moita",
+    "id": "754",
+    "latitude": "38.648232",
+    "longitude": "-9.044730",
+    "name": "MTA-00089"
+  },
+  "755": {
+    "city": "Moita",
+    "id": "755",
+    "latitude": "38.655921",
+    "longitude": "-9.019581",
+    "name": "MTA-00030"
+  },
+  "756": {
+    "city": "Moita",
+    "id": "756",
+    "latitude": "38.645517",
+    "longitude": "-9.025930",
+    "name": "MTA-00043"
+  },
+  "757": {
+    "city": "Moita",
+    "id": "757",
+    "latitude": "38.666439",
+    "longitude": "-8.986292",
+    "name": "MTA-00046"
+  },
+  "758": {
+    "city": "Moita",
+    "id": "758",
+    "latitude": "38.651279",
+    "longitude": "-8.993865",
+    "name": "MTA-00065"
+  },
+  "759": {
+    "city": "Moita",
+    "id": "759",
+    "latitude": "38.650357",
+    "longitude": "-8.986350",
+    "name": "MTA-00068"
+  },
+  "760": {
+    "city": "Moita",
+    "id": "760",
+    "latitude": "38.648133",
+    "longitude": "-8.988476",
+    "name": "MTA-00094"
+  },
+  "761": {
+    "city": "Moita",
+    "id": "761",
+    "latitude": "38.646566",
+    "longitude": "-8.989562",
+    "name": "MTA-00067"
+  },
+  "762": {
+    "city": "Moita",
+    "id": "762",
+    "latitude": "38.679880",
+    "longitude": "-8.983454",
+    "name": "MTA-00032"
+  },
+  "763": {
+    "city": "Moita",
+    "id": "763",
+    "latitude": "38.659497",
+    "longitude": "-8.987189",
+    "name": "MTA-00045"
+  },
+  "764": {
+    "city": "Moita",
+    "id": "764",
+    "latitude": "38.660898",
+    "longitude": "-9.0449748",
+    "name": "MTA-00076"
+  },
+  "765": {
+    "city": "Moita",
+    "id": "765",
+    "latitude": "38.654080",
+    "longitude": "-9.039119",
+    "name": "MTA-00084"
+  },
+  "766": {
+    "city": "Moita",
+    "id": "766",
+    "latitude": "38.652322",
+    "longitude": "-9.046518",
+    "name": "MTA-00086"
+  },
+  "767": {
+    "city": "Moita",
+    "id": "767",
+    "latitude": "38.645154",
+    "longitude": "-9.037318",
+    "name": "MTA-00087"
+  },
+  "768": {
+    "city": "Moita",
+    "id": "768",
+    "latitude": "38.656010",
+    "longitude": "-9.022992",
+    "name": "MTA-00039"
+  },
+  "769": {
+    "city": "Beja",
+    "id": "769",
+    "latitude": "38.010704",
+    "longitude": "-7.870597",
+    "name": "BJA-00069"
+  },
+  "770": {
+    "city": "Olhão",
+    "id": "770",
+    "latitude": "37.025182",
+    "longitude": "-7.841741",
+    "name": "OLH-00056"
+  },
+  "771": {
+    "city": "Figueira da Foz",
+    "id": "771",
+    "latitude": "40.152868",
+    "longitude": "-8.853825",
+    "name": "FIG-00054"
+  },
+  "772": {
+    "city": "Cascais",
+    "id": "772",
+    "latitude": "38.716101",
+    "longitude": "-9.427181",
+    "name": "CSC-00407"
+  },
+  "773": {
+    "city": "Cascais",
+    "id": "773",
+    "latitude": "38.695194",
+    "longitude": "-9.347827",
+    "name": "CSC-00533"
+  },
+  "774": {
+    "city": "Cascais",
+    "id": "774",
+    "latitude": "38.744610",
+    "longitude": "-9.387927",
+    "name": "CSC-00539"
+  },
+  "775": {
+    "city": "Cascais",
+    "id": "775",
+    "latitude": "38.707358",
+    "longitude": "-9.342459",
+    "name": "CSC-00548"
+  },
+  "776": {
+    "city": "Cascais",
+    "id": "776",
+    "latitude": "38.711594",
+    "longitude": "-9.413636",
+    "name": "CSC-00550"
+  },
+  "777": {
+    "city": "Moita",
+    "id": "777",
+    "latitude": "38.657148",
+    "longitude": "-9.022693",
+    "name": "MTA-00029"
+  },
+  "778": {
+    "city": "Moita",
+    "id": "778",
+    "latitude": "38.671628",
+    "longitude": "-9.003849",
+    "name": "MTA-00031"
+  },
+  "779": {
+    "city": "Moita",
+    "id": "779",
+    "latitude": "38.656657",
+    "longitude": "-9.045517",
+    "name": "MTA-00082"
+  },
+  "780": {
+    "city": "Moita",
+    "id": "780",
+    "latitude": "38.648979",
+    "longitude": "-9.020824",
+    "name": "MTA-00096"
+  },
+  "781": {
+    "city": "Cascais",
+    "id": "781",
+    "latitude": "38.697200",
+    "longitude": "-9.439622",
+    "name": "CSC-00524"
+  },
+  "782": {
+    "city": "Cascais",
+    "id": "782",
+    "latitude": "38.705653",
+    "longitude": "-9.377948",
+    "name": "CSC-00540"
+  },
+  "783": {
+    "city": "Moita",
+    "id": "783",
+    "latitude": "38.660946",
+    "longitude": "-9.042789",
+    "name": "MTA-00078"
+  },
+  "784": {
+    "city": "Moita",
+    "id": "784",
+    "latitude": "38.655718",
+    "longitude": "-9.041926",
+    "name": "MTA-00080"
+  },
+  "785": {
+    "city": "Moita",
+    "id": "785",
+    "latitude": "38.649561",
+    "longitude": "-8.989097",
+    "name": "MTA-00090"
+  },
+  "786": {
+    "city": "Cascais",
+    "id": "786",
+    "latitude": "38.677734",
+    "longitude": "-9.329673",
+    "name": "CSC-00444"
+  },
+  "787": {
+    "city": "Cascais",
+    "id": "787",
+    "latitude": "38.70528",
+    "longitude": "-9.40912",
+    "name": "CSC-00467"
+  },
+  "788": {
+    "city": "Cascais",
+    "id": "788",
+    "latitude": "38.697612",
+    "longitude": "-9.437335",
+    "name": "CSC-00523"
+  },
+  "789": {
+    "city": "Cascais",
+    "id": "789",
+    "latitude": "38.72461",
+    "longitude": "-9.32197",
+    "name": "CSC-00527"
+  },
+  "790": {
+    "city": "Cascais",
+    "id": "790",
+    "latitude": "38.693758",
+    "longitude": "-9.343698",
+    "name": "CSC-00534"
+  },
+  "791": {
+    "city": "Cascais",
+    "id": "791",
+    "latitude": "38.722714",
+    "longitude": "-9.408721",
+    "name": "CSC-00551"
+  },
+  "792": {
+    "city": "Cascais",
+    "id": "792",
+    "latitude": "38.697638",
+    "longitude": "-9.339761",
+    "name": "CSC-00560"
+  },
+  "793": {
+    "city": "Cascais",
+    "id": "793",
+    "latitude": "38.69368",
+    "longitude": "-9.35110",
+    "name": "CSC-00562"
+  },
+  "794": {
+    "city": "Figueira da Foz",
+    "id": "794",
+    "latitude": "40.14846",
+    "longitude": "-8.86235",
+    "name": "FIG-00046"
+  },
+  "795": {
+    "city": "Figueira da Foz",
+    "id": "795",
+    "latitude": "40.151945",
+    "longitude": "-8.866650",
+    "name": "FIG-00047"
+  },
+  "796": {
+    "city": "Figueira da Foz",
+    "id": "796",
+    "latitude": "40.150192",
+    "longitude": "-8.861729",
+    "name": "FIG-00048"
+  },
+  "797": {
+    "city": "Figueira da Foz",
+    "id": "797",
+    "latitude": "40.149054",
+    "longitude": "-8.856044",
+    "name": "FIG-00051"
+  },
+  "798": {
+    "city": "Figueira da Foz",
+    "id": "798",
+    "latitude": "40.157739",
+    "longitude": "-8.856932",
+    "name": "FIG-00052"
+  },
+  "799": {
+    "city": "Figueira da Foz",
+    "id": "799",
+    "latitude": "40.149272",
+    "longitude": "-8.845223",
+    "name": "FIG-00055"
+  },
+  "8": {
+    "city": "Lisboa",
+    "id": "8",
+    "latitude": "38.772545",
+    "longitude": "-9.095792",
+    "name": "MOBI-LSB-00713"
+  },
+  "800": {
+    "city": "Figueira da Foz",
+    "id": "800",
+    "latitude": "40.166737",
+    "longitude": "-8.848608",
+    "name": "FIG-00057"
+  },
+  "801": {
+    "city": "Figueira da Foz",
+    "id": "801",
+    "latitude": "40.148369",
+    "longitude": "-8.850795",
+    "name": "FIG-00058"
+  },
+  "802": {
+    "city": "Figueira da Foz",
+    "id": "802",
+    "latitude": "40.148758",
+    "longitude": "-8.853214",
+    "name": "FIG-00059"
+  },
+  "803": {
+    "city": "Figueira da Foz",
+    "id": "803",
+    "latitude": "40.160990",
+    "longitude": "-8.868162",
+    "name": "FIG-00060"
+  },
+  "804": {
+    "city": "Figueira da Foz",
+    "id": "804",
+    "latitude": "40.163382",
+    "longitude": "-8.868749",
+    "name": "FIG-00061"
+  },
+  "805": {
+    "city": "Figueira da Foz",
+    "id": "805",
+    "latitude": "40.162944",
+    "longitude": "-8.863008",
+    "name": "FIG-00063"
+  },
+  "806": {
+    "city": "Figueira da Foz",
+    "id": "806",
+    "latitude": "40.157769",
+    "longitude": "-8.868591",
+    "name": "FIG-00064"
+  },
+  "807": {
+    "city": "Figueira da Foz",
+    "id": "807",
+    "latitude": "40.160619",
+    "longitude": "-8.870600",
+    "name": "FIG-00065"
+  },
+  "808": {
+    "city": "Lisboa",
+    "id": "808",
+    "latitude": "38.77248",
+    "longitude": "-9.15278",
+    "name": "LSB-01195"
+  },
+  "809": {
+    "city": "Lisboa",
+    "id": "809",
+    "latitude": "38.75452",
+    "longitude": "-9.16941",
+    "name": "LSB-01199"
+  },
+  "810": {
+    "city": "Lisboa",
+    "id": "810",
+    "latitude": "38.75315",
+    "longitude": "-9.16800",
+    "name": "LSB-01200"
+  },
+  "811": {
+    "city": "Lisboa",
+    "id": "811",
+    "latitude": "38.75539",
+    "longitude": "-9.13216",
+    "name": "LSB-01202"
+  },
+  "812": {
+    "city": "Lisboa",
+    "id": "812",
+    "latitude": "38.75518",
+    "longitude": "-9.16793",
+    "name": "LSB-01203"
+  },
+  "813": {
+    "city": "Lisboa",
+    "id": "813",
+    "latitude": "38.76858",
+    "longitude": "-9.15580",
+    "name": "LSB-01212"
+  },
+  "814": {
+    "city": "Lisboa",
+    "id": "814",
+    "latitude": "38.76673",
+    "longitude": "-9.17160",
+    "name": "LSB-01219"
+  },
+  "815": {
+    "city": "Moita",
+    "id": "815",
+    "latitude": "38.666627",
+    "longitude": "-9.047501",
+    "name": "MTA-00050"
+  },
+  "816": {
+    "city": "Moita",
+    "id": "816",
+    "latitude": "38.648668",
+    "longitude": "-8.984958",
+    "name": "MTA-00063"
+  },
+  "817": {
+    "city": "Moita",
+    "id": "817",
+    "latitude": "38.665139",
+    "longitude": "-9.048121",
+    "name": "MTA-00073"
+  },
+  "818": {
+    "city": "Moita",
+    "id": "818",
+    "latitude": "38.654653",
+    "longitude": "-9.040932",
+    "name": "MTA-00081"
+  },
+  "819": {
+    "city": "Olhão",
+    "id": "819",
+    "latitude": "37.02430",
+    "longitude": "-7.83682",
+    "name": "OLH-00050"
+  },
+  "820": {
+    "city": "Santo Tirso",
+    "id": "820",
+    "latitude": "41.363275",
+    "longitude": "-8.406851",
+    "name": "STS-00055"
+  },
+  "821": {
+    "city": "Cascais",
+    "id": "821",
+    "latitude": "38.700487",
+    "longitude": "-9.340798",
+    "name": "CSC-00530"
+  },
+  "822": {
+    "city": "Lisboa",
+    "id": "822",
+    "latitude": "38.76601",
+    "longitude": "-9.17048",
+    "name": "LSB-01215"
+  },
+  "823": {
+    "city": "Lisboa",
+    "id": "823",
+    "latitude": "38.76065",
+    "longitude": "-9.16728",
+    "name": "LSB-01218"
+  },
+  "824": {
+    "city": "Lisboa",
+    "id": "824",
+    "latitude": "38.77074",
+    "longitude": "-9.16026",
+    "name": "LSB-01194"
+  },
+  "825": {
+    "city": "Lisboa",
+    "id": "825",
+    "latitude": "38.73655",
+    "longitude": "-9.13025",
+    "name": "LSB-01196"
+  },
+  "826": {
+    "city": "Lisboa",
+    "id": "826",
+    "latitude": "38.77698",
+    "longitude": "-9.15549",
+    "name": "LSB-01204"
+  },
+  "827": {
+    "city": "Lisboa",
+    "id": "827",
+    "latitude": "38.73909",
+    "longitude": "-9.12042",
+    "name": "LSB-01207"
+  },
+  "828": {
+    "city": "Lisboa",
+    "id": "828",
+    "latitude": "38.77376",
+    "longitude": "-9.16110",
+    "name": "LSB-01214"
+  },
+  "829": {
+    "city": "Lisboa",
+    "id": "829",
+    "latitude": "38.76280",
+    "longitude": "-9.17128",
+    "name": "LSB-01217"
+  },
+  "830": {
+    "city": "Moita",
+    "id": "830",
+    "latitude": "38.658617",
+    "longitude": "-8.994635",
+    "name": "MTA-00051"
+  },
+  "831": {
+    "city": "Cascais",
+    "id": "831",
+    "latitude": "38.695538",
+    "longitude": "-9.429629",
+    "name": "CSC-00500"
+  },
+  "832": {
+    "city": "Cascais",
+    "id": "832",
+    "latitude": "38.696389",
+    "longitude": "-9.347056",
+    "name": "CSC-00503"
+  },
+  "833": {
+    "city": "Cinfães",
+    "id": "833",
+    "latitude": "41.073233",
+    "longitude": "-8.093758",
+    "name": "CNF-00011"
+  },
+  "834": {
+    "city": "Cinfães",
+    "id": "834",
+    "latitude": "41.072589",
+    "longitude": "-8.092372",
+    "name": "CNF-00012"
+  },
+  "835": {
+    "city": "Sousel",
+    "id": "835",
+    "latitude": "38.9614180",
+    "longitude": "-7.7622743",
+    "name": "SSL-00003"
+  },
+  "836": {
+    "city": "Vinhais",
+    "id": "836",
+    "latitude": "41.833861",
+    "longitude": "-7.004278",
+    "name": "VNH-00003"
+  },
+  "837": {
+    "city": "Figueira da Foz",
+    "id": "837",
+    "latitude": "40.151026",
+    "longitude": "-8.860608",
+    "name": "FIG-00049"
+  },
+  "838": {
+    "city": "Cascais",
+    "id": "838",
+    "latitude": "38.703873",
+    "longitude": "-9.354521",
+    "name": "CSC-00547"
+  },
+  "839": {
+    "city": "Cascais",
+    "id": "839",
+    "latitude": "38.714243",
+    "longitude": "-9.393073",
+    "name": "CSC-00554"
+  },
+  "840": {
+    "city": "Cascais",
+    "id": "840",
+    "latitude": "38.691943",
+    "longitude": "-9.339190",
+    "name": "CSC-00535"
+  },
+  "841": {
+    "city": "Cascais",
+    "id": "841",
+    "latitude": "38.716084",
+    "longitude": "-9.416118",
+    "name": "CSC-00345"
+  },
+  "842": {
+    "city": "Cascais",
+    "id": "842",
+    "latitude": "38.68935",
+    "longitude": "-9.35474",
+    "name": "CSC-00566"
+  },
+  "843": {
+    "city": "Cascais",
+    "id": "843",
+    "latitude": "38.728799",
+    "longitude": "-9.449033",
+    "name": "CSC-00492"
+  },
+  "844": {
+    "city": "Cascais",
+    "id": "844",
+    "latitude": "38.699184",
+    "longitude": "-9.338291",
+    "name": "CSC-00531"
+  },
+  "845": {
+    "city": "Cascais",
+    "id": "845",
+    "latitude": "38.704645",
+    "longitude": "-9.392036",
+    "name": "CSC-00559"
+  },
+  "846": {
+    "city": "Figueira da Foz",
+    "id": "846",
+    "latitude": "40.155942",
+    "longitude": "-8.865811",
+    "name": "FIG-00056"
+  },
+  "847": {
+    "city": "Lisboa",
+    "id": "847",
+    "latitude": "38.76810",
+    "longitude": "-9.15812",
+    "name": "LSB-01213"
+  },
+  "848": {
+    "city": "Serpa",
+    "id": "848",
+    "latitude": "37.938083",
+    "longitude": "-7.603222",
+    "name": "SRP-00007"
+  },
+  "849": {
+    "city": "Lisboa",
+    "id": "849",
+    "latitude": "38.75472",
+    "longitude": "-9.13432",
+    "name": "LSB-01197"
+  },
+  "850": {
+    "city": "Lisboa",
+    "id": "850",
+    "latitude": "38.75505",
+    "longitude": "-9.13582",
+    "name": "LSB-01198"
+  },
+  "851": {
+    "city": "Lisboa",
+    "id": "851",
+    "latitude": "38.75724",
+    "longitude": "-9.13784",
+    "name": "LSB-01201"
+  },
+  "852": {
+    "city": "Lisboa",
+    "id": "852",
+    "latitude": "38.77262",
+    "longitude": "-9.15953",
+    "name": "LSB-01206"
+  },
+  "853": {
+    "city": "Lisboa",
+    "id": "853",
+    "latitude": "38.72624",
+    "longitude": "-9.11381",
+    "name": "LSB-01208"
+  },
+  "854": {
+    "city": "Lisboa",
+    "id": "854",
+    "latitude": "38.735715",
+    "longitude": "-9.127560",
+    "name": "LSB-00966"
+  },
+  "855": {
+    "city": "Cascais",
+    "id": "855",
+    "latitude": "38.701968",
+    "longitude": "-9.439399",
+    "name": "CSC-00489"
+  },
+  "856": {
+    "city": "Cascais",
+    "id": "856",
+    "latitude": "38.71220",
+    "longitude": "-9.32880",
+    "name": "CSC-00561"
+  },
+  "857": {
+    "city": "Moita",
+    "id": "857",
+    "latitude": "38.652568",
+    "longitude": "-8.992647",
+    "name": "MTA-00095"
+  },
+  "858": {
+    "city": "Lisboa",
+    "id": "858",
+    "latitude": "38.77704",
+    "longitude": "-9.15101",
+    "name": "LSB-01192"
+  },
+  "859": {
+    "city": "Lisboa",
+    "id": "859",
+    "latitude": "38.77434",
+    "longitude": "-9.09614",
+    "name": "LSB-01441"
+  },
+  "860": {
+    "city": "Figueira da Foz",
+    "id": "860",
+    "latitude": "40.155429",
+    "longitude": "-8.854116",
+    "name": "FIG-00053"
+  },
+  "861": {
+    "city": "Figueira da Foz",
+    "id": "861",
+    "latitude": "40.165307",
+    "longitude": "-8.866557",
+    "name": "FIG-00062"
+  },
+  "862": {
+    "city": "Cascais",
+    "id": "862",
+    "latitude": "38.70702",
+    "longitude": "-9.43269",
+    "name": "CSC-00436"
+  },
+  "863": {
+    "city": "Cascais",
+    "id": "863",
+    "latitude": "38.726728",
+    "longitude": "-9.319298",
+    "name": "CSC-00526"
+  },
+  "864": {
+    "city": "Cascais",
+    "id": "864",
+    "latitude": "38.705635",
+    "longitude": "-9.382991",
+    "name": "CSC-00541"
+  },
+  "865": {
+    "city": "Cascais",
+    "id": "865",
+    "latitude": "38.69111",
+    "longitude": "-9.35034",
+    "name": "CSC-00573"
+  },
+  "866": {
+    "city": "Lisboa",
+    "id": "866",
+    "latitude": "38.738154",
+    "longitude": "-9.123265",
+    "name": "LSB-00971"
+  },
+  "867": {
+    "city": "Lisboa",
+    "id": "867",
+    "latitude": "38.76676",
+    "longitude": "-9.15268",
+    "name": "LSB-01209"
+  },
+  "868": {
+    "city": "Lisboa",
+    "id": "868",
+    "latitude": "38.72939",
+    "longitude": "-9.12551",
+    "name": "LSB-01220"
+  },
+  "869": {
+    "city": "Lisboa",
+    "id": "869",
+    "latitude": "38.76217",
+    "longitude": "-9.16524",
+    "name": "LSB-01387"
+  },
+  "870": {
+    "city": "Oliveira de Frades",
+    "id": "870",
+    "latitude": "40.733556",
+    "longitude": "-8.173633",
+    "name": "OFR-00006"
+  },
+  "871": {
+    "city": "Figueira da Foz",
+    "id": "871",
+    "latitude": "40.152260",
+    "longitude": "-8.862271",
+    "name": "FIG-00050"
+  },
+  "872": {
+    "city": "Cascais",
+    "id": "872",
+    "latitude": "38.712866",
+    "longitude": "-9.350786",
+    "name": "CSC-00528"
+  },
+  "873": {
+    "city": "Cascais",
+    "id": "873",
+    "latitude": "38.683897",
+    "longitude": "-9.343163",
+    "name": "CSC-00537"
+  },
+  "874": {
+    "city": "Cascais",
+    "id": "874",
+    "latitude": "38.709423",
+    "longitude": "-9.387250",
+    "name": "CSC-00538"
+  },
+  "875": {
+    "city": "Cascais",
+    "id": "875",
+    "latitude": "38.70705",
+    "longitude": "-9.37815",
+    "name": "CSC-00556"
+  },
+  "876": {
+    "city": "Cascais",
+    "id": "876",
+    "latitude": "38.70023",
+    "longitude": "-9.37809",
+    "name": "CSC-00558"
+  },
+  "877": {
+    "city": "Cascais",
+    "id": "877",
+    "latitude": "38.73183",
+    "longitude": "-9.37771",
+    "name": "CSC-00563"
+  },
+  "878": {
+    "city": "Lisboa",
+    "id": "878",
+    "latitude": "38.725224",
+    "longitude": "-9.122163",
+    "name": "LSB-00969"
+  },
+  "879": {
+    "city": "Lisboa",
+    "id": "879",
+    "latitude": "38.735234",
+    "longitude": "-9.121442",
+    "name": "LSB-00970"
+  },
+  "880": {
+    "city": "Lisboa",
+    "id": "880",
+    "latitude": "38.77389",
+    "longitude": "-9.15254",
+    "name": "LSB-01193"
+  },
+  "881": {
+    "city": "Lisboa",
+    "id": "881",
+    "latitude": "38.77096",
+    "longitude": "-9.16198",
+    "name": "LSB-01205"
+  },
+  "882": {
+    "city": "Lisboa",
+    "id": "882",
+    "latitude": "38.76778",
+    "longitude": "-9.15912",
+    "name": "LSB-01210"
+  },
+  "883": {
+    "city": "Lisboa",
+    "id": "883",
+    "latitude": "38.76118",
+    "longitude": "-9.17384",
+    "name": "LSB-01216"
+  },
+  "884": {
+    "city": "Lisboa",
+    "id": "884",
+    "latitude": "38.738674",
+    "longitude": "-9.121761",
+    "name": "LSB-01190"
+  },
+  "885": {
+    "city": "Sousel",
+    "id": "885",
+    "latitude": "38.947938",
+    "longitude": "-7.8082668",
+    "name": "SSL-00004"
+  },
+  "886": {
+    "city": "Lisboa",
+    "id": "886",
+    "latitude": "38.737653",
+    "longitude": "-9.125689",
+    "name": "LSB-01189"
+  },
+  "887": {
+    "city": "Lisboa",
+    "id": "887",
+    "latitude": "38.76431",
+    "longitude": "-9.15904",
+    "name": "LSB-01382"
+  },
+  "888": {
+    "city": "Lisboa",
+    "id": "888",
+    "latitude": "38.728103",
+    "longitude": "-9.127770",
+    "name": "LSB-00974"
+  },
+  "889": {
+    "city": "Cascais",
+    "id": "889",
+    "latitude": "38.69947",
+    "longitude": "-9.43897",
+    "name": "CSC-00543"
+  },
+  "890": {
+    "city": "Cascais",
+    "id": "890",
+    "latitude": "38.699343",
+    "longitude": "-9.439980",
+    "name": "CSC-00544"
+  },
+  "891": {
+    "city": "Cascais",
+    "id": "891",
+    "latitude": "38.708813",
+    "longitude": "-9.343669",
+    "name": "CSC-00549"
+  },
+  "892": {
+    "city": "Cascais",
+    "id": "892",
+    "latitude": "38.716527",
+    "longitude": "-9.386192",
+    "name": "CSC-00525"
+  },
+  "893": {
+    "city": "Cascais",
+    "id": "893",
+    "latitude": "38.710623",
+    "longitude": "-9.404528",
+    "name": "CSC-00502"
+  },
+  "894": {
+    "city": "Cascais",
+    "id": "894",
+    "latitude": "38.701233",
+    "longitude": "-9.380194",
+    "name": "CSC-00557"
+  },
+  "895": {
+    "city": "Cascais",
+    "id": "895",
+    "latitude": "38.710809",
+    "longitude": "-9.374981",
+    "name": "CSC-00555"
+  },
+  "896": {
+    "city": "Lisboa",
+    "id": "896",
+    "latitude": "38.76253",
+    "longitude": "-9.15445",
+    "name": "LSB-01383"
+  },
+  "897": {
+    "city": "Lisboa",
+    "id": "897",
+    "latitude": "38.75209",
+    "longitude": "-9.11191",
+    "name": "LSB-01395"
+  },
+  "898": {
+    "city": "Lisboa",
+    "id": "898",
+    "latitude": "38.76646",
+    "longitude": "-9.12194",
+    "name": "LSB-01417"
+  },
+  "899": {
+    "city": "Lisboa",
+    "id": "899",
+    "latitude": "38.77492",
+    "longitude": "-9.11128",
+    "name": "LSB-01419"
+  },
+  "9": {
+    "city": "Santiago do Cacém",
+    "id": "9",
+    "latitude": "38.0392037",
+    "longitude": "-8.7325209",
+    "name": "STC-00012"
+  },
+  "900": {
+    "city": "Lisboa",
+    "id": "900",
+    "latitude": "38.723334",
+    "longitude": "-9.116272",
+    "name": "LSB-00968"
+  },
+  "901": {
+    "city": "Lisboa",
+    "id": "901",
+    "latitude": "38.726713",
+    "longitude": "-9.120871",
+    "name": "LSB-00972"
+  },
+  "902": {
+    "city": "Lisboa",
+    "id": "902",
+    "latitude": "38.71794",
+    "longitude": "-9.12585",
+    "name": "LSB-01187"
+  },
+  "903": {
+    "city": "Lisboa",
+    "id": "903",
+    "latitude": "38.76137",
+    "longitude": "-9.10659",
+    "name": "LSB-01414"
+  },
+  "904": {
+    "city": "Lisboa",
+    "id": "904",
+    "latitude": "38.724957",
+    "longitude": "-9.129613",
+    "name": "LSB-00973"
+  },
+  "905": {
+    "city": "Lisboa",
+    "id": "905",
+    "latitude": "38.76011",
+    "longitude": "-9.1141",
+    "name": "LSB-01421"
+  },
+  "906": {
+    "city": "Lisboa",
+    "id": "906",
+    "latitude": "38.76838",
+    "longitude": "-9.12093",
+    "name": "LSB-01415"
+  },
+  "907": {
+    "city": "Lisboa",
+    "id": "907",
+    "latitude": "38.74192",
+    "longitude": "-9.10757",
+    "name": "LSB-01396"
+  },
+  "908": {
+    "city": "Beja",
+    "id": "908",
+    "latitude": "38.01152",
+    "longitude": "-7.85476",
+    "name": "BJA-00071"
+  },
+  "909": {
+    "city": "Beja",
+    "id": "909",
+    "latitude": "38.00888",
+    "longitude": "-7.85466",
+    "name": "BJA-00072"
+  },
+  "910": {
+    "city": "Beja",
+    "id": "910",
+    "latitude": "38.01060",
+    "longitude": "-7.85330",
+    "name": "BJA-00073"
+  },
+  "911": {
+    "city": "Cascais",
+    "id": "911",
+    "latitude": "38.71959",
+    "longitude": "-9.40841",
+    "name": "CSC-00552"
+  },
+  "912": {
+    "city": "Cascais",
+    "id": "912",
+    "latitude": "38.70998",
+    "longitude": "-9.37620",
+    "name": "CSC-00567"
+  },
+  "913": {
+    "city": "Lisboa",
+    "id": "913",
+    "latitude": "38.724836",
+    "longitude": "-9.116227",
+    "name": "LSB-00967"
+  },
+  "914": {
+    "city": "Lisboa",
+    "id": "914",
+    "latitude": "38.76741",
+    "longitude": "-9.15563",
+    "name": "LSB-01211"
+  },
+  "915": {
+    "city": "Lisboa",
+    "id": "915",
+    "latitude": "38.73929",
+    "longitude": "-9.11279",
+    "name": "LSB-01393"
+  },
+  "916": {
+    "city": "Lisboa",
+    "id": "916",
+    "latitude": "38.74447",
+    "longitude": "-9.11307",
+    "name": "LSB-01399"
+  },
+  "917": {
+    "city": "Lisboa",
+    "id": "917",
+    "latitude": "38.75516",
+    "longitude": "-9.12565",
+    "name": "LSB-01400"
+  },
+  "918": {
+    "city": "Lisboa",
+    "id": "918",
+    "latitude": "38.76591",
+    "longitude": "-9.12433",
+    "name": "LSB-01416"
+  },
+  "919": {
+    "city": "Lisboa",
+    "id": "919",
+    "latitude": "38.78098",
+    "longitude": "-9.12154",
+    "name": "LSB-01418"
+  },
+  "920": {
+    "city": "Lisboa",
+    "id": "920",
+    "latitude": "38.77466",
+    "longitude": "-9.11403",
+    "name": "LSB-01420"
+  },
+  "921": {
+    "city": "Lisboa",
+    "id": "921",
+    "latitude": "38.76166",
+    "longitude": "-9.17127",
+    "name": "LSB-01384"
+  },
+  "922": {
+    "city": "Lisboa",
+    "id": "922",
+    "latitude": "38.75214",
+    "longitude": "-9.12466",
+    "name": "LSB-01397"
+  },
+  "923": {
+    "city": "Lisboa",
+    "id": "923",
+    "latitude": "38.74325",
+    "longitude": "-9.11097",
+    "name": "LSB-01398"
+  },
+  "924": {
+    "city": "Lisboa",
+    "id": "924",
+    "latitude": "38.75380",
+    "longitude": "-9.12536",
+    "name": "LSB-01401"
+  },
+  "925": {
+    "city": "Lisboa",
+    "id": "925",
+    "latitude": "38.75456",
+    "longitude": "-9.11621",
+    "name": "LSB-01402"
+  },
+  "926": {
+    "city": "Lisboa",
+    "id": "926",
+    "latitude": "38.75360",
+    "longitude": "-9.11236",
+    "name": "LSB-01403"
+  },
+  "927": {
+    "city": "Lisboa",
+    "id": "927",
+    "latitude": "38.75870",
+    "longitude": "-9.12236",
+    "name": "LSB-01405"
+  },
+  "928": {
+    "city": "Lisboa",
+    "id": "928",
+    "latitude": "38.74468",
+    "longitude": "-9.12095",
+    "name": "LSB-01411"
+  },
+  "930": {
+    "city": "Serpa",
+    "id": "930",
+    "latitude": "37.938677",
+    "longitude": "-7.603139",
+    "name": "SRP-00008"
+  },
+  "931": {
+    "city": "Cascais",
+    "id": "931",
+    "latitude": "38.707778",
+    "longitude": "-9.420528",
+    "name": "CSC-00432"
+  },
+  "932": {
+    "city": "Lisboa",
+    "id": "932",
+    "latitude": "38.74066",
+    "longitude": "-9.12381",
+    "name": "LSB-01342"
+  },
+  "933": {
+    "city": "Lisboa",
+    "id": "933",
+    "latitude": "38.74249",
+    "longitude": "-9.12407",
+    "name": "LSB-01343"
+  },
+  "934": {
+    "city": "Lisboa",
+    "id": "934",
+    "latitude": "38.74170",
+    "longitude": "-9.12404",
+    "name": "LSB-01344"
+  },
+  "935": {
+    "city": "Lisboa",
+    "id": "935",
+    "latitude": "38.74634",
+    "longitude": "-9.12047",
+    "name": "LSB-01404"
+  },
+  "936": {
+    "city": "Lisboa",
+    "id": "936",
+    "latitude": "38.74521",
+    "longitude": "-9.11917",
+    "name": "LSB-01408"
+  },
+  "937": {
+    "city": "Lisboa",
+    "id": "937",
+    "latitude": "38.76733",
+    "longitude": "-9.11207",
+    "name": "LSB-01423"
+  },
+  "938": {
+    "city": "Lousã",
+    "id": "938",
+    "latitude": "40.10874",
+    "longitude": "-8.24773",
+    "name": "LSA-00012"
+  }
+}

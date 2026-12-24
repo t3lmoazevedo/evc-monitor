@@ -1,0 +1,165 @@
+name: EVC Monitor Portugal
+
+on:
+  schedule:
+    - cron: "7 7 * * *" # Todos os dias às 07:07 UTC
+  push:
+    paths:
+      - ".github/workflows/monitor-evc.yml"
+  workflow_dispatch:     # Permite executar manualmente para testar
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+    steps:
+      - name: Checkout repositório
+        uses: actions/checkout@v5
+
+      - name: Configurar Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Verificar IONITY
+        id: ionity
+        continue-on-error: true
+        run: |
+          rm -f report.md
+          python scripts/check_ionity.py
+          if [ -f report.md ]; then
+            mkdir -p reports/ionity
+            REPORT_FILE="reports/ionity/$(date -u +%Y-%m-%d).md"
+            if [ -f "$REPORT_FILE" ]; then
+              printf '\n\n---\n\n' >> "$REPORT_FILE"
+              cat report.md >> "$REPORT_FILE"
+            else
+              cp report.md "$REPORT_FILE"
+            fi
+            mv report.md report_ionity.md
+          fi
+
+      - name: Verificar Atlante
+        id: atlante
+        continue-on-error: true
+        run: |
+          rm -f report.md
+          # -k necessário porque map.atlante.energy não envia o certificado intermédio na cadeia TLS
+          curl -fsSLk "https://map.atlante.energy/geodata.json" -o atlante_raw.json
+          python scripts/check_atlante.py atlante_raw.json
+          if [ -f report.md ]; then
+            mkdir -p reports/atlante
+            REPORT_FILE="reports/atlante/$(date -u +%Y-%m-%d).md"
+            if [ -f "$REPORT_FILE" ]; then
+              printf '\n\n---\n\n' >> "$REPORT_FILE"
+              cat report.md >> "$REPORT_FILE"
+            else
+              cp report.md "$REPORT_FILE"
+            fi
+            mv report.md report_atlante.md
+          fi
+
+      - name: Verificar Powerdot
+        id: powerdot
+        continue-on-error: true
+        run: |
+          rm -f report.md
+          curl -fsSL "https://www.powerdot.eu/api/locations" -o powerdot_raw.json
+          python scripts/check_powerdot.py powerdot_raw.json
+          if [ -f report.md ]; then
+            mkdir -p reports/powerdot
+            REPORT_FILE="reports/powerdot/$(date -u +%Y-%m-%d).md"
+            if [ -f "$REPORT_FILE" ]; then
+              printf '\n\n---\n\n' >> "$REPORT_FILE"
+              cat report.md >> "$REPORT_FILE"
+            else
+              cp report.md "$REPORT_FILE"
+            fi
+            mv report.md report_powerdot.md
+          fi
+
+      - name: Verificar WOWPlug
+        id: wowplug
+        continue-on-error: true
+        run: |
+          rm -f report.md
+          curl -fsSL "https://api.wowplug.com/map.json.php?b=1&c=w" -o wowplug_raw.json
+          python scripts/check_wowplug.py wowplug_raw.json
+          if [ -f report.md ]; then
+            mkdir -p reports/wowplug
+            REPORT_FILE="reports/wowplug/$(date -u +%Y-%m-%d).md"
+            if [ -f "$REPORT_FILE" ]; then
+              printf '\n\n---\n\n' >> "$REPORT_FILE"
+              cat report.md >> "$REPORT_FILE"
+            else
+              cp report.md "$REPORT_FILE"
+            fi
+            mv report.md report_wowplug.md
+          fi
+
+      - name: Verificar Iberdrola | bp pulse
+        id: iberdrola
+        continue-on-error: true
+        run: |
+          rm -f report.md
+          curl -fsSL "https://iberdrola-bppulse.pt/mapa-iberdrola/api/sites.json" -o sites_raw.json
+          python scripts/check_iberdrola_bppulse.py sites_raw.json
+          if [ -f report.md ]; then
+            mkdir -p reports/iberdrola-bppulse
+            REPORT_FILE="reports/iberdrola-bppulse/$(date -u +%Y-%m-%d).md"
+            if [ -f "$REPORT_FILE" ]; then
+              printf '\n\n---\n\n' >> "$REPORT_FILE"
+              cat report.md >> "$REPORT_FILE"
+            else
+              cp report.md "$REPORT_FILE"
+            fi
+            mv report.md report_iberdrola.md
+          fi
+
+      - name: Verificar Tesla Supercharger
+        id: tesla
+        continue-on-error: true
+        run: |
+          rm -f report.md
+          curl -fsSL "https://supercharge.info/service/supercharge/allSites" -o sc_raw.json
+          python scripts/check_tesla_supercharger.py sc_raw.json
+          if [ -f report.md ]; then
+            mkdir -p reports/tesla-supercharger
+            REPORT_FILE="reports/tesla-supercharger/$(date -u +%Y-%m-%d).md"
+            if [ -f "$REPORT_FILE" ]; then
+              printf '\n\n---\n\n' >> "$REPORT_FILE"
+              cat report.md >> "$REPORT_FILE"
+            else
+              cp report.md "$REPORT_FILE"
+            fi
+            mv report.md report_tesla.md
+          fi
+
+      - name: Guardar snapshots e relatórios
+        run: |
+          if [ -n "$(git status --porcelain data reports)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data
+            [ -d reports ] && git add reports
+            git commit -m "chore: atualizar snapshots e relatórios EVC Portugal ($(date -u +%Y-%m-%d))"
+            git push
+          fi
+
+      - name: Criar Issues para redes com alterações
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TODAY=$(date -u +%Y-%m-%d)
+          [ -f report_ionity.md ] && gh issue create --title "IONITY Portugal: alterações detetadas ($TODAY)" --body-file report_ionity.md
+          [ -f report_atlante.md ] && gh issue create --title "Atlante Portugal: alterações detetadas ($TODAY)" --body-file report_atlante.md
+          [ -f report_powerdot.md ] && gh issue create --title "Powerdot Portugal: alterações detetadas ($TODAY)" --body-file report_powerdot.md
+          [ -f report_wowplug.md ] && gh issue create --title "WOWPlug Portugal: alterações detetadas ($TODAY)" --body-file report_wowplug.md
+          [ -f report_iberdrola.md ] && gh issue create --title "Iberdrola | bp pulse Portugal: alterações detetadas ($TODAY)" --body-file report_iberdrola.md
+          [ -f report_tesla.md ] && gh issue create --title "Tesla Supercharger Portugal: alterações detetadas ($TODAY)" --body-file report_tesla.md
+          true
