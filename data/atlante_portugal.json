@@ -4304,7 +4304,7 @@
   },
   "Mobie - GRD-80003-40.53755--7.27709": {
     "city": "Centro",
-    "commissioningForecast": "2027-09-03 00:00:00",
+    "commissioningForecast": "2022-05-08 00:00:00",
     "connectorsTotal": 4,
     "country": "PT",
     "id": "Mobie - GRD-80003-40.53755--7.27709",
@@ -4564,7 +4564,7 @@
   },
   "Mobie - MGL-80004-40.60048--7.75272": {
     "city": "Centro",
-    "commissioningForecast": "2027-12-03 00:00:00",
+    "commissioningForecast": "2022-07-19 00:00:00",
     "connectorsTotal": 4,
     "country": "PT",
     "id": "Mobie - MGL-80004-40.60048--7.75272",
@@ -4899,6 +4899,19 @@
     "name": "Atlante - CM Nazaré - Av. Manuel Remígio (praia)",
     "state": "ONLINE",
     "street": "Avenida Manuel Remígio"
+  },
+  "NZR-00057": {
+    "city": "Nazaré",
+    "commissioningForecast": "",
+    "connectorsTotal": 2,
+    "country": "PRT",
+    "id": "NZR-00057",
+    "latitude": "39.5962899",
+    "longitude": "-9.0719098",
+    "maxPowerKw": 100,
+    "name": "Atlante - CM Nazaré - Rua Branco Martins",
+    "state": "ONLINE",
+    "street": "Rua Branco Martins"
   },
   "OBD-00026": {
     "city": "Óbidos",
