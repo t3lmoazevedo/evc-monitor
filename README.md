@@ -19,6 +19,6 @@ O workflow [`.github/workflows/monitor-evc.yml`](.github/workflows/monitor-evc.y
 
 1. Verifica cada uma das 6 redes de forma independente (se uma falhar temporariamente, as outras continuam).
 2. Deteta **novos postos**, **mudanças de estado**, **alterações de conectores** e **remoções** em Portugal.
-3. Atualiza os snapshots em `data/` e guarda os relatórios em `reports/<rede>-YYYY-MM-DD.md`.
+3. Atualiza os snapshots em `data/` e guarda os relatórios em `reports/YYYY-MM-DD <operador>.md`.
 4. Abre uma **Issue no GitHub** por cada rede com alterações detetadas (basta ativar **Watch → Custom → Issues** neste repositório para receber alertas por email).
 5. Faz **um único commit** diário com todas as alterações.

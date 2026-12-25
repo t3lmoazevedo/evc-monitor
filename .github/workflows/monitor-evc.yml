@@ -34,7 +34,7 @@ jobs:
           python scripts/check_ionity.py
           if [ -f report.md ]; then
             mkdir -p reports
-            REPORT_FILE="reports/ionity-$(date -u +%Y-%m-%d).md"
+            REPORT_FILE="reports/$(date -u +%Y-%m-%d) ionity.md"
             if [ -f "$REPORT_FILE" ]; then
               printf '\n\n---\n\n' >> "$REPORT_FILE"
               cat report.md >> "$REPORT_FILE"
@@ -54,7 +54,7 @@ jobs:
           python scripts/check_atlante.py atlante_raw.json
           if [ -f report.md ]; then
             mkdir -p reports
-            REPORT_FILE="reports/atlante-$(date -u +%Y-%m-%d).md"
+            REPORT_FILE="reports/$(date -u +%Y-%m-%d) atlante.md"
             if [ -f "$REPORT_FILE" ]; then
               printf '\n\n---\n\n' >> "$REPORT_FILE"
               cat report.md >> "$REPORT_FILE"
@@ -73,7 +73,7 @@ jobs:
           python scripts/check_powerdot.py powerdot_raw.json
           if [ -f report.md ]; then
             mkdir -p reports
-            REPORT_FILE="reports/powerdot-$(date -u +%Y-%m-%d).md"
+            REPORT_FILE="reports/$(date -u +%Y-%m-%d) powerdot.md"
             if [ -f "$REPORT_FILE" ]; then
               printf '\n\n---\n\n' >> "$REPORT_FILE"
               cat report.md >> "$REPORT_FILE"
@@ -92,7 +92,7 @@ jobs:
           python scripts/check_wowplug.py wowplug_raw.json
           if [ -f report.md ]; then
             mkdir -p reports
-            REPORT_FILE="reports/wowplug-$(date -u +%Y-%m-%d).md"
+            REPORT_FILE="reports/$(date -u +%Y-%m-%d) wowplug.md"
             if [ -f "$REPORT_FILE" ]; then
               printf '\n\n---\n\n' >> "$REPORT_FILE"
               cat report.md >> "$REPORT_FILE"
@@ -111,7 +111,7 @@ jobs:
           python scripts/check_iberdrola_bppulse.py sites_raw.json
           if [ -f report.md ]; then
             mkdir -p reports
-            REPORT_FILE="reports/iberdrola-bppulse-$(date -u +%Y-%m-%d).md"
+            REPORT_FILE="reports/$(date -u +%Y-%m-%d) iberdrola-bppulse.md"
             if [ -f "$REPORT_FILE" ]; then
               printf '\n\n---\n\n' >> "$REPORT_FILE"
               cat report.md >> "$REPORT_FILE"
@@ -130,7 +130,7 @@ jobs:
           python scripts/check_tesla_supercharger.py sc_raw.json
           if [ -f report.md ]; then
             mkdir -p reports
-            REPORT_FILE="reports/tesla-supercharger-$(date -u +%Y-%m-%d).md"
+            REPORT_FILE="reports/$(date -u +%Y-%m-%d) tesla-supercharger.md"
             if [ -f "$REPORT_FILE" ]; then
               printf '\n\n---\n\n' >> "$REPORT_FILE"
               cat report.md >> "$REPORT_FILE"
@@ -142,6 +142,10 @@ jobs:
 
       - name: Guardar snapshots e relatórios
         run: |
+          git rm --ignore-unmatch \
+            "reports/atlante-2026-12-25.md" \
+            "reports/powerdot-2026-12-24.md" \
+            "reports/powerdot-2026-12-25.md"
           if [ -n "$(git status --porcelain data reports)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
