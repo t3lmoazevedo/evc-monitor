@@ -349,6 +349,20 @@
     "spotsTotal": 6,
     "state": "Active"
   },
+  "a2106000007nV9kAAE": {
+    "address": "Circular Urbana D. Luís I , Santarem, Santarém 2005-353",
+    "city": "Santarem",
+    "code": "PT14-0004",
+    "connectorsTotal": 6,
+    "id": "a2106000007nV9kAAE",
+    "latitude": "39.257585332441",
+    "longitude": "-8.7013490957355",
+    "maxPowerKw": 400,
+    "name": "Santarém - Circular Urbana",
+    "postalCode": "2005-353",
+    "spotsTotal": 6,
+    "state": "Active"
+  },
   "a2106000007nV9lAAE": {
     "address": "Rua João Pereira Fernandes , Pevidem, Braga 4835-324",
     "city": "Pevidem",
@@ -1441,20 +1455,6 @@
     "spotsTotal": 2,
     "state": "Active"
   },
-  "a21aa0000000VZ6AAM": {
-    "address": "Praça José Queirós 1800 , Lisboa, Lisboa 1800-237",
-    "city": "Lisboa",
-    "code": "PT11-0043",
-    "connectorsTotal": 4,
-    "id": "a21aa0000000VZ6AAM",
-    "latitude": "38.7737498",
-    "longitude": "-9.1052199",
-    "maxPowerKw": 400,
-    "name": "Lisboa - Moscavide",
-    "postalCode": "1800-237",
-    "spotsTotal": 4,
-    "state": "Active"
-  },
   "a21aa0000000VZIAA2": {
     "address": "R. do Tronco 623, 4465-275 , Sao Mamede de Infesta, Porto 4465-275",
     "city": "Sao Mamede de Infesta",
@@ -1833,6 +1833,20 @@
     "spotsTotal": 6,
     "state": "Active"
   },
+  "a21aa000000FSiLAAW": {
+    "address": "E.leclerc FAFE , Fafe, Braga 4820",
+    "city": "Fafe",
+    "code": "PT03-0022",
+    "connectorsTotal": 10,
+    "id": "a21aa000000FSiLAAW",
+    "latitude": "41.4527191431",
+    "longitude": "-8.1895659510651",
+    "maxPowerKw": 400,
+    "name": "Fafe - Estrada de Guimarães",
+    "postalCode": "4820",
+    "spotsTotal": 10,
+    "state": "Active"
+  },
   "a21aa000000GdgXAAS": {
     "address": "Zona Industrial de Sabrosa 25 , Sabrosa, Vila Real 5060",
     "city": "Sabrosa",
@@ -2181,6 +2195,20 @@
     "name": "Leiria - Vale Sepal",
     "postalCode": "2410-279",
     "spotsTotal": 8,
+    "state": "Active"
+  },
+  "a21aa000002myXGAAY": {
+    "address": "Rua do Laboratório 5 , Montijo, Setúbal 2870-803 Portugal",
+    "city": "Montijo",
+    "code": "PT15-0035",
+    "connectorsTotal": 4,
+    "id": "a21aa000002myXGAAY",
+    "latitude": "38.69397498",
+    "longitude": "-8.947379491",
+    "maxPowerKw": 200,
+    "name": "Montijo - Afonseiro",
+    "postalCode": "2870-803",
+    "spotsTotal": 4,
     "state": "Active"
   },
   "a21bi00000015s5AAA": {

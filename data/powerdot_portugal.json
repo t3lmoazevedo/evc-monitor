@@ -5412,11 +5412,11 @@
     "state": "open"
   },
   "508": {
-    "address": "Av. Silva Gomes 66",
+    "address": "Av. Silva Gomes 76",
     "connectorsTotal": 4,
     "id": "508",
-    "latitude": "38.626358402811",
-    "longitude": "-9.1109696570431",
+    "latitude": "38.625947697117",
+    "longitude": "-9.1108543220555",
     "maxPowerKw": 60,
     "name": "E.Leclerc - Seixal",
     "slug": "eleclerc-seixal",
@@ -5996,7 +5996,7 @@
   },
   "844": {
     "address": "Rotunda Nuno Rodrigues dos Santos 2",
-    "connectorsTotal": 13,
+    "connectorsTotal": 14,
     "id": "844",
     "latitude": "38.782545918836",
     "longitude": "-9.1119104620754",
