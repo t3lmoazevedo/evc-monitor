@@ -4333,6 +4333,17 @@
     "slug": "elefante-azul-quinta-do-conde",
     "state": "unknown"
   },
+  "3669": {
+    "address": "Rua José Félix Ferreira 1b",
+    "connectorsTotal": 2,
+    "id": "3669",
+    "latitude": "38.632065136151",
+    "longitude": "-9.0492039760303",
+    "maxPowerKw": 120,
+    "name": "Elefante Azul - Barreiro",
+    "slug": "elefante-azul-barreiro",
+    "state": "unknown"
+  },
   "367": {
     "address": "R. Gen. Humberto Delgado 29",
     "connectorsTotal": 2,
