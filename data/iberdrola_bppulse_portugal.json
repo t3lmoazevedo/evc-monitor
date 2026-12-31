@@ -1455,6 +1455,20 @@
     "spotsTotal": 2,
     "state": "Active"
   },
+  "a21aa0000000VZ6AAM": {
+    "address": "Praça José Queirós 1800 , Lisboa, Lisboa 1800-237",
+    "city": "Lisboa",
+    "code": "PT11-0043",
+    "connectorsTotal": 4,
+    "id": "a21aa0000000VZ6AAM",
+    "latitude": "38.7737498",
+    "longitude": "-9.1052199",
+    "maxPowerKw": 400,
+    "name": "Lisboa - Moscavide",
+    "postalCode": "1800-237",
+    "spotsTotal": 4,
+    "state": "Active"
+  },
   "a21aa0000000VZIAA2": {
     "address": "R. do Tronco 623, 4465-275 , Sao Mamede de Infesta, Porto 4465-275",
     "city": "Sao Mamede de Infesta",
