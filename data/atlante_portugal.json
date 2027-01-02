@@ -1481,19 +1481,6 @@
     "state": "ONLINE",
     "street": "R. Vitorino Fróis 37"
   },
-  "CM Nazaré - Rua Branco Martins-39.59628992318435--9.071909892898049": {
-    "city": "",
-    "commissioningForecast": "2026-12-18 00:00:00",
-    "connectorsTotal": 2,
-    "country": "PT",
-    "id": "CM Nazaré - Rua Branco Martins-39.59628992318435--9.071909892898049",
-    "latitude": "39.59628992318435",
-    "longitude": "-9.071909892898049",
-    "maxPowerKw": 100,
-    "name": "CM Nazaré - Rua Branco Martins",
-    "state": "WAITING FOR CONNECTION",
-    "street": "Rua Branco Martins"
-  },
   "CNT-80003": {
     "city": "Cantanhede",
     "commissioningForecast": "",
@@ -2601,7 +2588,7 @@
   },
   "Junta Freguesia Sazes EnergyArk-40.3063963--8.3243928": {
     "city": "Penacova",
-    "commissioningForecast": "2027-01-04 00:00:00",
+    "commissioningForecast": "2027-01-13 00:00:00",
     "connectorsTotal": 8,
     "country": "PT",
     "id": "Junta Freguesia Sazes EnergyArk-40.3063963--8.3243928",

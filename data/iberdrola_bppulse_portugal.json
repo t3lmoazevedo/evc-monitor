@@ -1105,6 +1105,20 @@
     "spotsTotal": 2,
     "state": "Active"
   },
+  "a21aa0000000NnuAAE": {
+    "address": "Estrada dos Ciprestes , Setubal, Setúbal 2900-314",
+    "city": "Setubal",
+    "code": "PT15-0008",
+    "connectorsTotal": 4,
+    "id": "a21aa0000000NnuAAE",
+    "latitude": "38.5325906",
+    "longitude": "-8.8843155",
+    "maxPowerKw": 200,
+    "name": "Setúbal - Av Ciprestes",
+    "postalCode": "2900-314",
+    "spotsTotal": 4,
+    "state": "Active"
+  },
   "a21aa0000000NnvAAE": {
     "address": "Av. Dona Leonor de Oliveira Fernandes Posto BP - Portas Machede, 7000-753 Évora , Evora, evora 7000-753",
     "city": "Evora",
