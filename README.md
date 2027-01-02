@@ -1,6 +1,6 @@
 # EVC Monitor Portugal
 
-Monitorização automática diária consolidada de postos de carregamento de veículos elétricos em **Portugal**, utilizando **GitHub Actions**.
+Monitorização automática diária consolidada de postos de carregamento de veículos elétricos em **Portugal**, utilizando **GitHub Actions** acionada por um **Cloudflare Worker** (`evc-monitor-cron`).
 
 ## Redes monitorizadas
 
@@ -15,7 +15,7 @@ Monitorização automática diária consolidada de postos de carregamento de ve�
 
 ## Como funciona
 
-O workflow [`.github/workflows/monitor-evc.yml`](.github/workflows/monitor-evc.yml) corre todos os dias às **05:43 UTC** (e permite execução manual em **Actions → EVC Monitor Portugal → Run workflow**):
+O workflow [`.github/workflows/monitor-evc.yml`](.github/workflows/monitor-evc.yml) é disparado todos os dias às **05:43 UTC** via `workflow_dispatch` pelo Cloudflare Worker `evc-monitor-cron` (evitando atrasos do `schedule` nativo do GitHub Actions). Também permite execução manual em **Actions → EVC Monitor Portugal → Run workflow**:
 
 1. Verifica cada uma das 6 redes de forma independente (se uma falhar temporariamente, as outras continuam).
 2. Deteta **novos postos**, **mudanças de estado**, **alterações de conectores** e **remoções** em Portugal.

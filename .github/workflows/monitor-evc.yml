@@ -1,12 +1,12 @@
 name: EVC Monitor Portugal
 
 on:
-  schedule:
-    - cron: "43 5 * * *" # Todos os dias às 05:43 UTC (horário fora de pico)
+  # Agendamento diário (05:43 UTC) gerido pelo Cloudflare Worker `evc-monitor-cron`
+  # para evitar os atrasos da fila `schedule` do GitHub Actions.
   push:
     paths:
       - ".github/workflows/monitor-evc.yml"
-  workflow_dispatch:     # Permite executar manualmente para testar
+  workflow_dispatch:     # Acionado pelo Cloudflare Worker e disponível para teste manual
 
 permissions:
   contents: write
